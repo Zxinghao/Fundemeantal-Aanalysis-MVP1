@@ -9,7 +9,7 @@
     "baselineAt": "2026-09-08T22:06:30.139Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:33:58.139Z",
+      "capturedAt": "2026-12-08T18:27:27.316Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -167,7 +167,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:33:58.139Z",
+    "lastCheckedAt": "2026-12-08T18:27:27.316Z",
     "lastChangedAt": "2026-12-04T14:51:23.829Z",
     "lastError": null
   },
@@ -177,11 +177,11 @@
     "cadence": "daily",
     "url": "https://www.forvia.com/en/newsroom",
     "title": "Press | FORVIA",
-    "hash": "d70b9d9133358d30913eba227e9136bd4e283dd203aa7474969c37bdcca45708",
+    "hash": "c1f69927e784a8c2a4f14e2fe5e7c8dcdf8eaad2d5b94a8de498e9987c048dff",
     "baselineAt": "2026-09-08T22:06:30.788Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:33:58.707Z",
+      "capturedAt": "2026-12-08T18:27:27.906Z",
       "keywords": [
         "hydrogen",
         "storage",
@@ -198,8 +198,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:33:58.707Z",
-    "lastChangedAt": "2026-12-07T19:33:58.707Z",
+    "lastCheckedAt": "2026-12-08T18:27:27.906Z",
+    "lastChangedAt": "2026-12-08T18:27:27.906Z",
     "lastError": null
   },
   "garrett-news": {
@@ -212,7 +212,7 @@
     "baselineAt": "2026-09-08T22:06:32.629Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:00.632Z",
+      "capturedAt": "2026-12-08T18:27:29.897Z",
       "keywords": [
         "fuel cell",
         "compressor",
@@ -355,7 +355,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:00.632Z",
+    "lastCheckedAt": "2026-12-08T18:27:29.897Z",
     "lastChangedAt": "2026-11-25T17:13:46.609Z",
     "lastError": null
   },
@@ -365,11 +365,11 @@
     "cadence": "weekly",
     "url": "https://www.energy.gov/eere/fuelcells/hydrogen-and-fuel-cell-technologies-office",
     "title": "Alternative Fuels and Feedstocks Office | Department of Energy",
-    "hash": "1027354f0b6cd3d0b09841520a75e5136d72587f92fb72d67946c064ad71330d",
+    "hash": "ea2633060023a7046b293acc28e181c2dac7283635b10d9c1cf92dae8136097e",
     "baselineAt": "2026-09-09T07:03:51.954Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:04.107Z",
+      "capturedAt": "2026-12-08T18:27:34.618Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -590,8 +590,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:04.107Z",
-    "lastChangedAt": "2026-12-04T14:51:30.406Z",
+    "lastCheckedAt": "2026-12-08T18:27:34.618Z",
+    "lastChangedAt": "2026-12-08T18:27:34.618Z",
     "lastError": null
   },
   "umicore-ir": {
@@ -600,11 +600,11 @@
     "cadence": "weekly",
     "url": "https://www.umicore.com/en/investors/",
     "title": "Investor relations | Umicore",
-    "hash": "78c713089dcefce9064b47499411b2cbacc994d9b1c71bb7df6fe2e5bdd6fd3e",
+    "hash": "e39e8ea21f9e984be501727b9e31649b121082bb084ad88c12a56f08fc60b090",
     "baselineAt": "2026-09-09T07:03:52.032Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:04.276Z",
+      "capturedAt": "2026-12-08T18:27:34.788Z",
       "keywords": [
         "fuel cell",
         "catalyst",
@@ -649,8 +649,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:04.276Z",
-    "lastChangedAt": "2026-12-07T19:34:04.276Z",
+    "lastCheckedAt": "2026-12-08T18:27:34.788Z",
+    "lastChangedAt": "2026-12-08T18:27:34.788Z",
     "lastError": null
   },
   "sgl-ir": {
@@ -663,7 +663,7 @@
     "baselineAt": "2026-09-09T07:03:53.205Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:05.946Z",
+      "capturedAt": "2026-12-08T18:27:36.374Z",
       "keywords": [
         "fuel cell",
         "GDL",
@@ -687,7 +687,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:05.946Z",
+    "lastCheckedAt": "2026-12-08T18:27:36.374Z",
     "lastChangedAt": "2026-11-11T14:23:41.370Z",
     "lastError": null
   },
@@ -701,7 +701,7 @@
     "baselineAt": "2026-09-09T07:08:07.547Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:06.845Z",
+      "capturedAt": "2026-12-08T18:27:37.308Z",
       "keywords": [
         "results",
         "order",
@@ -770,7 +770,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:06.845Z",
+    "lastCheckedAt": "2026-12-08T18:27:37.308Z",
     "lastChangedAt": "2026-12-05T15:38:27.385Z",
     "lastError": null
   },
@@ -1005,7 +1005,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:19.438Z",
+    "lastCheckedAt": "2026-12-08T18:27:53.399Z",
     "lastChangedAt": "2026-10-30T12:56:41.568Z",
     "lastError": "HTTP 403"
   },
@@ -1019,7 +1019,7 @@
     "baselineAt": "2026-09-08T22:06:34.846Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:19.604Z",
+      "capturedAt": "2026-12-08T18:27:53.610Z",
       "keywords": [
         "co-packaged optics",
         "pluggable laser source",
@@ -1037,7 +1037,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:19.604Z",
+    "lastCheckedAt": "2026-12-08T18:27:53.610Z",
     "lastChangedAt": "2026-11-27T16:40:49.177Z",
     "lastError": null
   },
@@ -1047,11 +1047,11 @@
     "cadence": "daily",
     "url": "https://www.marvell.com/solutions/data-center/optical-dsp.html",
     "title": "Marvell Optical DSPs | Powering the Future of AI Infrastructure - Marvell",
-    "hash": "931256bb696c531dbe8dff7652b0291f7ad2735da021048eb66cc709e3686099",
+    "hash": "80c5038392a8cdf22277b161f89cc6368cc2669f2ea9f970d1d2edf1631c4621",
     "baselineAt": "2026-09-08T22:06:34.938Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:19.681Z",
+      "capturedAt": "2026-12-08T18:27:54.000Z",
       "keywords": [
         "optical DSP",
         "PAM4",
@@ -1272,8 +1272,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:19.681Z",
-    "lastChangedAt": "2026-11-21T14:40:07.454Z",
+    "lastCheckedAt": "2026-12-08T18:27:54.000Z",
+    "lastChangedAt": "2026-12-08T18:27:54.000Z",
     "lastError": null
   },
   "coherent-datacenter": {
@@ -1282,11 +1282,11 @@
     "cadence": "daily",
     "url": "https://www.coherent.com/datacenter-communications",
     "title": "Datacenter and Communications | Coherent",
-    "hash": "b2870e7e55025f5e7c4e48e5638473b95b5dd17d83305fa95f2734c94be146f1",
+    "hash": "1ae71c86decd0d583e5c1254c716549f4c3842866028d2d32fb4b3a5b910b5be",
     "baselineAt": "2026-09-08T22:06:35.436Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:20.154Z",
+      "capturedAt": "2026-12-08T18:27:54.709Z",
       "keywords": [
         "datacenter",
         "800G",
@@ -1508,8 +1508,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:20.154Z",
-    "lastChangedAt": "2026-12-07T19:34:20.154Z",
+    "lastCheckedAt": "2026-12-08T18:27:54.709Z",
+    "lastChangedAt": "2026-12-08T18:27:54.709Z",
     "lastError": null
   },
   "lumentum-eml": {
@@ -1522,7 +1522,7 @@
     "baselineAt": "2026-09-08T22:06:35.710Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:22.418Z",
+      "capturedAt": "2026-12-08T18:27:56.553Z",
       "keywords": [
         "EML",
         "modulated laser",
@@ -1632,7 +1632,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:22.418Z",
+    "lastCheckedAt": "2026-12-08T18:27:56.553Z",
     "lastChangedAt": "2026-06-08T08:07:24.628Z",
     "lastError": null
   },
@@ -1646,7 +1646,7 @@
     "baselineAt": "2026-09-08T22:06:35.829Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:22.568Z",
+      "capturedAt": "2026-12-08T18:27:56.663Z",
       "keywords": [
         "optical components",
         "packaging",
@@ -1727,7 +1727,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:22.568Z",
+    "lastCheckedAt": "2026-12-08T18:27:56.663Z",
     "lastChangedAt": "2026-11-11T14:23:53.747Z",
     "lastError": null
   },
@@ -1741,7 +1741,7 @@
     "baselineAt": "2026-09-09T07:03:57.992Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:35.257Z",
+      "capturedAt": "2026-12-08T18:27:59.152Z",
       "keywords": [
         "Bailly",
         "51.2",
@@ -1962,7 +1962,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:35.257Z",
+    "lastCheckedAt": "2026-12-08T18:27:59.152Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -1972,11 +1972,11 @@
     "cadence": "weekly",
     "url": "https://www.marvell.com/products/pam-dsp.html",
     "title": "PAM4 Optical DSPs | Enabling high-bandwidth optical interconnects for AI infrastructure",
-    "hash": "1106b098b40c1e8c617ffe57f0d37ad5bee3eeb43bf3228a9c59b1be4ec49e1d",
+    "hash": "ed63786b4e5f8d94526b57e830924e057b6d46ac3d75bd8ab5993581dd182405",
     "baselineAt": "2026-09-09T07:03:58.124Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:35.565Z",
+      "capturedAt": "2026-12-08T18:27:59.453Z",
       "keywords": [
         "PAM4",
         "DSP",
@@ -2197,8 +2197,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:35.565Z",
-    "lastChangedAt": "2026-11-21T14:40:11.880Z",
+    "lastCheckedAt": "2026-12-08T18:27:59.453Z",
+    "lastChangedAt": "2026-12-08T18:27:59.453Z",
     "lastError": null
   },
   "eoptolink-800g": {
@@ -2211,7 +2211,7 @@
     "baselineAt": "2026-09-09T07:03:58.260Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:35.671Z",
+      "capturedAt": "2026-12-08T18:27:59.609Z",
       "keywords": [
         "800G",
         "optical transceiver",
@@ -2431,7 +2431,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:35.671Z",
+    "lastCheckedAt": "2026-12-08T18:27:59.609Z",
     "lastChangedAt": "2026-09-16T11:35:40.428Z",
     "lastError": null
   },
@@ -2445,7 +2445,7 @@
     "baselineAt": "2026-09-09T06:04:16.623Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:08.276Z",
+      "capturedAt": "2026-12-08T18:27:38.164Z",
       "keywords": [
         "fuel cell",
         "catalyst coated membrane",
@@ -2617,7 +2617,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:08.276Z",
+    "lastCheckedAt": "2026-12-08T18:27:38.164Z",
     "lastChangedAt": "2026-12-04T14:51:33.602Z",
     "lastError": null
   },
@@ -2631,7 +2631,7 @@
     "baselineAt": "2026-09-09T06:04:17.480Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:08.818Z",
+      "capturedAt": "2026-12-08T18:27:38.987Z",
       "keywords": [
         "fuel cell catalyst",
         "PEM",
@@ -2797,7 +2797,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:08.818Z",
+    "lastCheckedAt": "2026-12-08T18:27:38.987Z",
     "lastChangedAt": "2026-11-24T17:45:50.163Z",
     "lastError": null
   },
@@ -2811,7 +2811,7 @@
     "baselineAt": "2026-09-09T06:26:04.221Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:09.638Z",
+      "capturedAt": "2026-12-08T18:27:39.808Z",
       "keywords": [
         "SIGRACET",
         "gas diffusion layer",
@@ -3031,7 +3031,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:09.638Z",
+    "lastCheckedAt": "2026-12-08T18:27:39.808Z",
     "lastChangedAt": "2026-11-11T14:23:44.188Z",
     "lastError": null
   },
@@ -3041,11 +3041,11 @@
     "cadence": "weekly",
     "url": "https://www.forvia.com/en/pioneering-technologies/electrification-and-energy-management/hydrogen-storage-systems",
     "title": "Hydrogen storage systems | FORVIA",
-    "hash": "d04618218eb63c67dcfe6662f8f87e356adcbf1102bd785bb1ff6d9c16a14048",
+    "hash": "3c3cca278cfcc70ee800ca5b73b5a4e5f38811d3cc5ed5aeca08c6c46f5fe8d9",
     "baselineAt": "2026-09-09T06:04:19.454Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:13.380Z",
+      "capturedAt": "2026-12-08T18:27:44.203Z",
       "keywords": [
         "hydrogen storage",
         "Type IV",
@@ -3056,8 +3056,8 @@
       ],
       "segments": [
         {
-          "hash": "a3c40e556cf455e1434cb36625c756a9242ad30fde7c4e11866b44160ab87fdb",
-          "excerpt": "Hydrogen storage systems | FORVIA Skip to main content Share price : 8.95€ -1.99% Forvia Search Low Carbon Mode Enable Browse FORVIA.com in Low-Carbon Mode to reduce",
+          "hash": "3575faa1587ab9d20fb7af3d19854de41cf304c24fbb5073740a13f7e49ce27c",
+          "excerpt": "Hydrogen storage systems | FORVIA Skip to main content Share price : 8.72€ -2.59% Forvia Search Low Carbon Mode Enable Browse FORVIA.com in Low-Carbon Mode to reduce",
           "matchedKeywords": [
             "hydrogen storage"
           ]
@@ -3225,8 +3225,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:13.380Z",
-    "lastChangedAt": "2026-12-07T19:34:13.380Z",
+    "lastCheckedAt": "2026-12-08T18:27:44.203Z",
+    "lastChangedAt": "2026-12-08T18:27:44.203Z",
     "lastError": null
   },
   "hexagon-purus": {
@@ -3239,7 +3239,7 @@
     "baselineAt": "2026-09-09T06:04:20.529Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:14.425Z",
+      "capturedAt": "2026-12-08T18:27:45.324Z",
       "keywords": [
         "hydrogen storage",
         "Type 4",
@@ -3257,7 +3257,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:14.425Z",
+    "lastCheckedAt": "2026-12-08T18:27:45.324Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -3271,7 +3271,7 @@
     "baselineAt": "2026-09-09T06:04:22.984Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:17.101Z",
+      "capturedAt": "2026-12-08T18:27:50.622Z",
       "keywords": [
         "fuel cell compressor",
         "electric compressor",
@@ -3492,7 +3492,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:17.101Z",
+    "lastCheckedAt": "2026-12-08T18:27:50.622Z",
     "lastChangedAt": "2026-11-24T17:45:57.233Z",
     "lastError": null
   },
@@ -3502,11 +3502,11 @@
     "cadence": "weekly",
     "url": "https://www.energy.gov/eere/fuelcells/parts-fuel-cell",
     "title": "Parts of a Fuel Cell | Department of Energy",
-    "hash": "438cb8e25d4aa54a0044c7b593136666e9910e6127fde6acce811a7ddb285980",
+    "hash": "1ff5f74ec3f6a69387ccdfa6239a58ff7df0938c0d39c47fa7912b7ba3573448",
     "baselineAt": "2026-09-09T06:04:26.236Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:19.076Z",
+      "capturedAt": "2026-12-08T18:27:53.249Z",
       "keywords": [
         "membrane electrode assembly",
         "MEA",
@@ -3727,8 +3727,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:19.076Z",
-    "lastChangedAt": "2026-12-04T14:51:43.632Z",
+    "lastCheckedAt": "2026-12-08T18:27:53.249Z",
+    "lastChangedAt": "2026-12-08T18:27:53.249Z",
     "lastError": null
   },
   "doe-hydrogen-storage": {
@@ -3737,11 +3737,11 @@
     "cadence": "weekly",
     "url": "https://www.energy.gov/eere/fuelcells/physical-hydrogen-storage",
     "title": "Physical Hydrogen Storage | Department of Energy",
-    "hash": "01a444d5f693e0d1d9ca9537252f2f5740eb85f1d1bb1721706ddf5c81542aac",
+    "hash": "53b52048e6ed828c89ba5ae06da6d425cd83284cd83e71b3a398023778947a5c",
     "baselineAt": "2026-09-09T06:04:26.527Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:19.160Z",
+      "capturedAt": "2026-12-08T18:27:53.333Z",
       "keywords": [
         "350 bar",
         "700 bar",
@@ -3927,8 +3927,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:19.160Z",
-    "lastChangedAt": "2026-12-04T14:51:43.725Z",
+    "lastCheckedAt": "2026-12-08T18:27:53.333Z",
+    "lastChangedAt": "2026-12-08T18:27:53.333Z",
     "lastError": null
   },
   "toray-official-news": {
@@ -3941,7 +3941,7 @@
     "baselineAt": "2026-11-11T14:23:37.062Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:01.246Z",
+      "capturedAt": "2026-12-08T18:27:30.642Z",
       "keywords": [
         "carbon fiber",
         "fuel cell",
@@ -3959,7 +3959,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:01.246Z",
+    "lastCheckedAt": "2026-12-08T18:27:30.642Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -3973,7 +3973,7 @@
     "baselineAt": "2026-11-11T14:23:37.649Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:01.667Z",
+      "capturedAt": "2026-12-08T18:27:31.701Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -4195,7 +4195,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:01.667Z",
+    "lastCheckedAt": "2026-12-08T18:27:31.701Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -4205,11 +4205,11 @@
     "cadence": "daily",
     "url": "https://www.ballard.com/investor-hub/",
     "title": "Investor Hub - Ballard",
-    "hash": "6ad681adcbac87d016f6db01e03a4b1ba4d8116f870c8772b821e6704a3bef3c",
+    "hash": "0d8b7d53ce4d0434eb78666f0151cef72161065348d36ed7d80ed5735064ee73",
     "baselineAt": "2026-11-11T14:23:38.982Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:03.495Z",
+      "capturedAt": "2026-12-08T18:27:33.630Z",
       "keywords": [
         "fuel cell",
         "production",
@@ -4360,15 +4360,15 @@
           ]
         },
         {
-          "hash": "71bb6413bcd15dc511e160e2646302f5ccf2b50d428ebfb5ed0d903f27d848a5",
-          "excerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.57 (-7.10%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.10 (-6.78%) TSX:BLDP Document Library Press relea…",
+          "hash": "159447eeee8da0e862d4859b68074bf685881451a78819597bde18a87276ef5d",
+          "excerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.53 (-2.55%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.06 (-3.64%) TSX:BLDP Document Library Press relea…",
           "matchedKeywords": [
             "power systems"
           ]
         },
         {
-          "hash": "f515e3ddae5c1e550fd27960275255811e14d4e5b6e8d62af93ef085541ce3e4",
-          "excerpt": "t library TSX:BLDP Ballard Power Systems $1.57 (-7.10%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.10 (-6.78%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
+          "hash": "0f345fb4ca11918cb040e218e30a6a1cf9f4101f1a27dff094f1c99d13193583",
+          "excerpt": "t library TSX:BLDP Ballard Power Systems $1.53 (-2.55%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.06 (-3.64%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
           "matchedKeywords": [
             "power systems"
           ]
@@ -4403,8 +4403,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-07T19:34:03.495Z",
-    "lastChangedAt": "2026-12-07T19:34:03.495Z",
+    "lastCheckedAt": "2026-12-08T18:27:33.630Z",
+    "lastChangedAt": "2026-12-08T18:27:33.630Z",
     "lastError": null
   },
   "innolight-news": {
@@ -4412,12 +4412,12 @@
     "industryId": "ai-optics",
     "cadence": "daily",
     "url": "https://www.innolight.com/news",
-    "title": "News",
-    "hash": "78c950f015cb4232b8fa671f65fd780f84af7bc24ec935f32ced4635a4cd1672",
+    "title": "",
+    "hash": "7688157ec3895a691d3d22738e7f2c79ab0ba6be0cba49dbeec1c95a2cd88d92",
     "baselineAt": "2026-11-11T14:23:56.032Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-07T19:34:34.386Z",
+      "capturedAt": "2026-12-08T18:27:58.350Z",
       "keywords": [
         "800G",
         "1.6T",
@@ -4426,221 +4426,10 @@
         "pluggable",
         "production"
       ],
-      "segments": [
-        {
-          "hash": "8edbce80b20b6bb24f44316e475712ce267ab88c1ed539006e249a127b7721fd",
-          "excerpt": "Read More --> What’s Hot InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 -- InnoLight Technology, the leade…",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "31a49759fb21c67b764b74edc27f401f7b472feaedc48ac9558beca429128931",
-          "excerpt": "OFC 2023 in San Diego, CA Learn More InnoLight Collaborates with Marvell on the Launch of 800G ZR/ZR+ Optical Modules for Data Center Interconnects SAN DIEGO, March 25, 2024 -- Recent surge of regenerative AI demand is …",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "6eca67acb0e279ea2b70b1871eb9a8b3d540f2bed0cbd75d6d1c182938945157",
-          "excerpt": "orks. The Inno InnoLight at OFC 2022 | InnoLight and Spirent jointly demonstrate 400G and 800G test platforms CALABASAS, CA. -March 8, 2022 -Spirent Communications plc (LSE:SPT) announced the availability of its latest …",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "8865e81c99d8f499a7454af321ecab934b50cfe4c2be5088b44514fd1c639511",
-          "excerpt": "2 -Spirent Communications plc (LSE:SPT) announced the availability of its latest 400G and 800G test platforms at OFC2022. InnoLight Technology Conducts Live Demo of 400G QSFP-DD FR4 Optical Transceivers at OFC 2018 SUZH…",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "17dd67cb37ea324a44aacba88ebd0233b2907b712ead10c450b913fb61f96b9c",
-          "excerpt": ".. Company information Media reports InnoLight Collaborates with Marvell on the Launch of 800G ZR/ZR+ Optical Modules for Data Center Interconnects SAN DIEGO, March 25, 2024 -- Recent surge of regenerative AI demand is …",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "280ce9bf248cc56515e40a74cc9be0fb997c2c34b51d4b9b48b7f73d3b2f1046",
-          "excerpt": "rks. The Inno 2024-03-26 InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 -- InnoLight Technology, the leade…",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "33feab7cbfb5185e980e88e8e6577dc228f61b8e9517abe24de22c20af3ca770",
-          "excerpt": "CA 2024-02-23 InnoLight at OFC 2022 | InnoLight and Spirent jointly demonstrate 400G and 800G test platforms CALABASAS, CA. -March 8, 2022 -Spirent Communications plc (LSE:SPT) announced the availability of its latest 4…",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "27ccbb7f55fda42b63386f7839c24ddd7048d4871f22821f9317f8a2c602a51a",
-          "excerpt": "2 -Spirent Communications plc (LSE:SPT) announced the availability of its latest 400G and 800G test platforms at OFC2022. 2022-03-11 InnoLight Technology Conducts Live Demo of 400G QSFP-DD FR4 Optical Transceivers at OF…",
-          "matchedKeywords": [
-            "800G"
-          ]
-        },
-        {
-          "hash": "383469d138f18fc28756e5c5e44d585cb7bfdc7cf3497cbbe91490da0430e85b",
-          "excerpt": "w Trade Compliance ESG Newsroom Read More --> What’s Hot InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 --…",
-          "matchedKeywords": [
-            "1.6T"
-          ]
-        },
-        {
-          "hash": "541eadf2985e1416ec0856ef0b63b104c2184734bf66efc8bb64fb1267eb7356",
-          "excerpt": "ader in data center optics, announced today that it will showcase a live demonstration of 1.6T OSFP-XD DR8+ pluggable optical transceiver at OFC 2023 in San Diego, CA Learn More InnoLight Collaborates with Marvell on th…",
-          "matchedKeywords": [
-            "1.6T"
-          ]
-        },
-        {
-          "hash": "e95e73c8c74ab92a4eb8b87eda9b47d09a73433af7b4003e0f749e7744d2caab",
-          "excerpt": "n and optical transmission networks. The Inno 2024-03-26 InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 --…",
-          "matchedKeywords": [
-            "1.6T"
-          ]
-        },
-        {
-          "hash": "1c08837ac1f275c98b791d4a9d48004c97a96a77ccd0ab18f04b3eed346610c7",
-          "excerpt": "ader in data center optics, announced today that it will showcase a live demonstration of 1.6T OSFP-XD DR8+ pluggable optical transceiver at OFC 2023 in San Diego, CA 2024-02-23 InnoLight at OFC 2022 | InnoLight and Spi…",
-          "matchedKeywords": [
-            "1.6T"
-          ]
-        },
-        {
-          "hash": "8540e0f9f75ed20467b2657e1c6a0b5f7397f2d50476cf7adcae3d0f657f7b72",
-          "excerpt": "What’s Hot InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 -- InnoLight Technology, the leader in data cent…",
-          "matchedKeywords": [
-            "transceiver"
-          ]
-        },
-        {
-          "hash": "eca36974b410b460091fd653a09c7b3b47811864168cebee90100b7e9e2244a0",
-          "excerpt": "d today that it will showcase a live demonstration of 1.6T OSFP-XD DR8+ pluggable optical transceiver at OFC 2023 in San Diego, CA Learn More InnoLight Collaborates with Marvell on the Launch of 800G ZR/ZR+ Optical Modu…",
-          "matchedKeywords": [
-            "transceiver"
-          ]
-        },
-        {
-          "hash": "56881cd71cd2d85331f1b7a3adb2cb08d31df0629891b8d565412756b9701ad4",
-          "excerpt": "platforms at OFC2022. InnoLight Technology Conducts Live Demo of 400G QSFP-DD FR4 Optical Transceivers at OFC 2018 SUZHOU, China and SANTA CLARA, Calif., March 9, 2018 -- InnoLight Technology (Suzhou) Ltd,... Company in…",
-          "matchedKeywords": [
-            "transceiver"
-          ]
-        },
-        {
-          "hash": "4776fbd7b8eb5e97b95e6dd10059ab6c73c580654a8f5a34996f3d1b2d7e31d0",
-          "excerpt": "2024-03-26 InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 -- InnoLight Technology, the leader in data cent…",
-          "matchedKeywords": [
-            "transceiver"
-          ]
-        },
-        {
-          "hash": "9d6f08ca1562aeee03a04629395e9cf0ecc23cbdbef15c156772960090aa0eab",
-          "excerpt": "d today that it will showcase a live demonstration of 1.6T OSFP-XD DR8+ pluggable optical transceiver at OFC 2023 in San Diego, CA 2024-02-23 InnoLight at OFC 2022 | InnoLight and Spirent jointly demonstrate 400G and 80…",
-          "matchedKeywords": [
-            "transceiver"
-          ]
-        },
-        {
-          "hash": "306f6361bfb00440c6a9c627c70614f20721a6864b0b6105bf85ea7637a3bca5",
-          "excerpt": "t OFC2022. 2022-03-11 InnoLight Technology Conducts Live Demo of 400G QSFP-DD FR4 Optical Transceivers at OFC 2018 SUZHOU, China and SANTA CLARA, Calif., March 9, 2018 -- InnoLight Technology (Suzhou) Ltd,... 2018-03-09…",
-          "matchedKeywords": [
-            "transceiver"
-          ]
-        },
-        {
-          "hash": "4e4931cafaaf6af30d8b2549b381422df17ba507b8738eab4c42529fa22ee79e",
-          "excerpt": "ws --> Home Solutions AI and Data Center Networking Mobile Networking Metro and Long Haul Optical Networking About Us Overview Trade Compliance ESG Newsroom Contact Us --> --> 中文 --> --> --> --> Log in --> --> --> News …",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "4945aab20dd4cda99dffe2e682b5903fffb044ddee4ed70de30e1ec382c21f5c",
-          "excerpt": "re Home Solutions --> AI and Data Center Networking Mobile Networking Metro and Long Haul Optical Networking --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> About Us --> Overview Trade Compliance ESG Newsroo…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "99f79956b78aa9fc4eda9c442b548e619c660d851de5b0b901983aaac17ee9d8",
-          "excerpt": "> --> --> --> --> --> --> --> --> --> --> Contact Us --> CN --> --> Search --> A Model of Optical Communication Enterprise Around the World --> --> --> --> 中文 --> English --> --> --> --> --> --> News Center Company info…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "49283240a03891fb8eb6654bc34c74cc49313b553fc5505a78688c860d1cb82b",
-          "excerpt": "More --> What’s Hot InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 -- InnoLight Technology, the leader in …",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "3a9c992243e31a3886b27733892d4f338d98ec7c3d440018c9ddd4fc5f393638",
-          "excerpt": "announced today that it will showcase a live demonstration of 1.6T OSFP-XD DR8+ pluggable optical transceiver at OFC 2023 in San Diego, CA Learn More InnoLight Collaborates with Marvell on the Launch of 800G ZR/ZR+ Opti…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "f4515f9d84381b57e68fb7b580f3a1bdfa7ff35a04491deec0b22339630d9e24",
-          "excerpt": "San Diego, CA Learn More InnoLight Collaborates with Marvell on the Launch of 800G ZR/ZR+ Optical Modules for Data Center Interconnects SAN DIEGO, March 25, 2024 -- Recent surge of regenerative AI demand is driving high…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "4a73e2d5f313770b0ab648de87f868cbd956788eb84208f08428f061dc6ffb88",
-          "excerpt": "er traffic, heightening the requirements for bandwidth in data center interconnection and optical transmission networks. The Inno InnoLight at OFC 2022 | InnoLight and Spirent jointly demonstrate 400G and 800G test plat…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "78ce9c8e90cec1e647370f05313fbc00e3425d3b83e276d2a2e983106eacd262",
-          "excerpt": "0G test platforms at OFC2022. InnoLight Technology Conducts Live Demo of 400G QSFP-DD FR4 Optical Transceivers at OFC 2018 SUZHOU, China and SANTA CLARA, Calif., March 9, 2018 -- InnoLight Technology (Suzhou) Ltd,... Co…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "821fa02b0b352db8f2b238739003279cedde545e9c75570bfd16fa8cc6a4d06b",
-          "excerpt": "nformation Media reports InnoLight Collaborates with Marvell on the Launch of 800G ZR/ZR+ Optical Modules for Data Center Interconnects SAN DIEGO, March 25, 2024 -- Recent surge of regenerative AI demand is driving high…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "89773f31a215b67b76b0de454c7e06221bed2678d810b76408d3faadd748c6c4",
-          "excerpt": "er traffic, heightening the requirements for bandwidth in data center interconnection and optical transmission networks. The Inno 2024-03-26 InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical …",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "6b6892f03a05a4ddae57a64a003b2c4721c45d7202530384fe8078a248d462be",
-          "excerpt": "The Inno 2024-03-26 InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers at OFC 2023 SUZHOU, China and SANTA CLARA, California, March 3, 2023 -- InnoLight Technology, the leader in …",
-          "matchedKeywords": [
-            "optical"
-          ]
-        },
-        {
-          "hash": "81f8e86c0c3a92283b16278e1f9d371a886da5fe4a14a395a8526645eab3298a",
-          "excerpt": "announced today that it will showcase a live demonstration of 1.6T OSFP-XD DR8+ pluggable optical transceiver at OFC 2023 in San Diego, CA 2024-02-23 InnoLight at OFC 2022 | InnoLight and Spirent jointly demonstrate 400…",
-          "matchedKeywords": [
-            "optical"
-          ]
-        }
-      ]
+      "segments": []
     },
-    "lastCheckedAt": "2026-12-07T19:34:34.386Z",
-    "lastChangedAt": null,
+    "lastCheckedAt": "2026-12-08T18:27:58.350Z",
+    "lastChangedAt": "2026-12-08T18:27:58.350Z",
     "lastError": null
   }
 }

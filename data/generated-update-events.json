@@ -1,5 +1,514 @@
 [
   {
+    "id": "web-ai-optics-2026-12-16-coherent-datacenter-596ed95f7bff",
+    "sourceType": "ai_scan",
+    "status": "pending",
+    "industryId": "ai-optics",
+    "companyId": "coherent",
+    "nodeId": "laser",
+    "impactType": "technology_change",
+    "summary": "Coherent data-center communications changed. The scanner isolated 4 added and 4 removed keyword-focused context window(s) on \"Datacenter and Communications | Coherent\". Review the excerpts before changing the supply-chain thesis.",
+    "sourceUrl": "https://www.coherent.com/datacenter-communications",
+    "sourceNote": "Candidate event generated after the web scanner detected a page-content fingerprint change. Watched-context excerpts narrow the review target but do not prove semantic materiality.",
+    "sourceIds": [
+      "coherent-datacenter"
+    ],
+    "submittedBy": "ai",
+    "reviewDecision": null,
+    "reviewedAt": null,
+    "detectedAt": "2026-12-16T02:20:34.032Z",
+    "lastSeenAt": "2026-12-16T02:20:34.032Z",
+    "changeSignature": "596ed95f7bff",
+    "confidence": "medium",
+    "evidenceLevel": "A",
+    "changeEvidence": {
+      "status": "comparable",
+      "method": "watched-context-diff-v1",
+      "added": [
+        "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Solutions Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instrume…",
+        "ainability Careers Locations Events Legal ISO Certificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Solutions Products Explore All Products O…",
+        "tificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Solutions Products Explore All Products Optical Transceivers Optical Circuit Switch Interc…",
+        "etworking Platform PhotonLink PhotonLink Generate Shape Guide Receive Solutions Solutions Datacenter Enterprise Networking Terrestrial Communications Submarine Telecom Space-Based Telecom Quantum Technologies Advanced T…"
+      ],
+      "removed": [
+        "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Applications Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instr…",
+        "ainability Careers Locations Events Legal ISO Certificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Applications Products Explore All Product…",
+        "tificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Applications Products Explore All Products Optical Transceivers Optical Circuit Switch Int…",
+        "ing Platform PhotonLink PhotonLink Generate Shape Guide Receive Applications Applications Datacenter Enterprise Networking Terrestrial Communications Submarine Telecom Space-Based Telecom Quantum Technologies Advanced T…"
+      ],
+      "addedCount": 4,
+      "removedCount": 4,
+      "currentRelevant": [],
+      "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+    },
+    "analysis": {
+      "reviewPriority": "high",
+      "matchedKeywords": [
+        "datacenter",
+        "laser",
+        "transceiver"
+      ],
+      "affectedTarget": "company:coherent",
+      "changeEvidenceStatus": "comparable",
+      "analystSummary": "The page changed and 8 keyword-focused context window(s) changed. Review the surfaced excerpts before forming a claim.",
+      "recommendedChecks": [
+        "Read the added and removed watched-context excerpts, then open the primary source for surrounding context.",
+        "Separate the observed text change from the investment claim it may support.",
+        "If a score changes, attach a dimension-specific scoreEvidence record with rationale, source IDs, evidence date, and provenance."
+      ],
+      "suggestedDatabaseAction": "Review companies.coherent; prepare an explicit evidence-backed patch only if the disclosure changes a supported field."
+    },
+    "researchPacket": {
+      "schemaVersion": "1.0",
+      "evidence": [
+        {
+          "id": "web-ai-optics-2026-12-16-coherent-datacenter-596ed95f7bff-evidence-1",
+          "sourceId": "coherent-datacenter",
+          "sourceType": "company_official",
+          "url": "https://www.coherent.com/datacenter-communications",
+          "pageTitle": "Datacenter and Communications | Coherent",
+          "observedAt": "2026-12-16T02:20:34.032Z",
+          "evidenceLevel": "A",
+          "matchedKeywords": [
+            "datacenter",
+            "laser",
+            "transceiver"
+          ],
+          "observation": "The page fingerprint changed and the watched-context diff isolated 4 added and 4 removed context window(s).",
+          "changeSet": {
+            "status": "comparable",
+            "method": "watched-context-diff-v1",
+            "added": [
+              "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Solutions Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instrume…",
+              "ainability Careers Locations Events Legal ISO Certificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Solutions Products Explore All Products O…",
+              "tificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Solutions Products Explore All Products Optical Transceivers Optical Circuit Switch Interc…",
+              "etworking Platform PhotonLink PhotonLink Generate Shape Guide Receive Solutions Solutions Datacenter Enterprise Networking Terrestrial Communications Submarine Telecom Space-Based Telecom Quantum Technologies Advanced T…"
+            ],
+            "removed": [
+              "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Applications Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instr…",
+              "ainability Careers Locations Events Legal ISO Certificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Applications Products Explore All Product…",
+              "tificates Contact Us Supply Chain Browse Datacenter and Communications Industrial Company Datacenter and Communications Products Applications Products Explore All Products Optical Transceivers Optical Circuit Switch Int…",
+              "ing Platform PhotonLink PhotonLink Generate Shape Guide Receive Applications Applications Datacenter Enterprise Networking Terrestrial Communications Submarine Telecom Space-Based Telecom Quantum Technologies Advanced T…"
+            ],
+            "addedCount": 4,
+            "removedCount": 4,
+            "currentRelevant": [],
+            "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+          },
+          "limitation": "The watched-context diff narrows the changed text around configured keywords, but it is not semantic interpretation. Dynamic page content or nearby boilerplate can still create noise; verify the primary source before supporting a claim."
+        }
+      ],
+      "claim": {
+        "id": "web-ai-optics-2026-12-16-coherent-datacenter-596ed95f7bff-claim-1",
+        "status": "unverified",
+        "type": "technology_change",
+        "target": "company:coherent",
+        "statement": "Potential technology change affecting company:coherent; exact materiality is not yet verified.",
+        "confidence": "medium",
+        "rationale": "A changed monitored page also contains changed keyword-focused context. This narrows the review target but does not prove the investment implication."
+      },
+      "proposedPatch": {
+        "status": "draft",
+        "executable": false,
+        "operations": [
+          {
+            "op": "review",
+            "path": "companies.coherent.recentUpdates",
+            "value": null,
+            "reason": "Replace this review placeholder with an evidence-specific operation only after the exact disclosure is verified.",
+            "requiresHumanInput": true
+          }
+        ]
+      },
+      "semanticCandidate": {
+        "schemaVersion": "1.0",
+        "status": "candidate",
+        "generator": {
+          "type": "deterministic_heuristic",
+          "version": "1.0"
+        },
+        "createdAt": "2026-12-16T02:20:34.032Z",
+        "target": "company:coherent",
+        "observedFacts": [
+          {
+            "id": "fact-context-change-1",
+            "type": "watched_context_change",
+            "status": "candidate",
+            "beforeExcerpt": "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Applications Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instr…",
+            "afterExcerpt": "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Solutions Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instrume…",
+            "matchedKeywords": [
+              "datacenter",
+              "laser",
+              "transceiver"
+            ],
+            "statement": "A keyword-focused source context changed between the previous and current snapshots.",
+            "requiresPrimarySourceVerification": true
+          },
+          {
+            "id": "fact-numeric-change-1",
+            "type": "numeric_change_candidate",
+            "status": "candidate",
+            "beforeExcerpt": "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Applications Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instr…",
+            "afterExcerpt": "- Booth 4805, San Francisco, CA &middot; January 30 &ndash; February 4, 2027 Language: EN Datacenter and Communications Products Solutions Optical Transceivers Optical Circuit Switch Interconnect Cables Optical Instrume…",
+            "beforeValue": "4805",
+            "afterValue": "30",
+            "unit": null,
+            "matchedKeywords": [
+              "datacenter",
+              "laser",
+              "transceiver"
+            ],
+            "statement": "Possible numeric disclosure change in watched context: 4805 → 30.",
+            "requiresPrimarySourceVerification": true
+          }
+        ],
+        "interpretation": {
+          "status": "candidate",
+          "type": "technology_change",
+          "statement": "Potential technology change disclosure change for company:coherent; a numeric value changed in keyword-focused context and requires primary-source verification.",
+          "confidence": "medium",
+          "rationale": "The same keyword-focused context contains a changed comparable numeric token. This is a review lead, not proof that the number has the same business meaning in both excerpts.",
+          "requiresPrimarySourceVerification": true
+        },
+        "scoreImpact": {
+          "status": "review_required",
+          "candidateDimensions": [
+            "validationBarrier",
+            "switchingCost"
+          ],
+          "direction": null,
+          "proposedScores": {},
+          "reason": "These rubric dimensions may be relevant to the event type, but no direction or score change is proposed before the disclosure is verified."
+        }
+      }
+    },
+    "firstDetectedAt": "2026-12-16T02:20:34.032Z"
+  },
+  {
+    "id": "web-fuel-cell-2026-12-16-ballard-investor-news-0d9625a70ace",
+    "sourceType": "ai_scan",
+    "status": "pending",
+    "industryId": "fuel-cell",
+    "companyId": "ballard",
+    "nodeId": "stack",
+    "impactType": "policy_change",
+    "summary": "Ballard official investor newsroom changed. The scanner isolated 2 added and 2 removed keyword-focused context window(s) on \"Investor Hub - Ballard\". Review the excerpts before changing the supply-chain thesis.",
+    "sourceUrl": "https://www.ballard.com/investor-hub/",
+    "sourceNote": "Candidate event generated after the web scanner detected a page-content fingerprint change. Watched-context excerpts narrow the review target but do not prove semantic materiality.",
+    "sourceIds": [
+      "ballard-investor-news"
+    ],
+    "submittedBy": "ai",
+    "reviewDecision": null,
+    "reviewedAt": null,
+    "detectedAt": "2026-12-16T02:20:14.601Z",
+    "lastSeenAt": "2026-12-16T02:20:14.601Z",
+    "changeSignature": "0d9625a70ace",
+    "confidence": "medium",
+    "evidenceLevel": "A",
+    "changeEvidence": {
+      "status": "comparable",
+      "method": "watched-context-diff-v1",
+      "added": [
+        "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.49 (-0.67%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.04 (0.00%) TSX:BLDP Document Library Press releas…",
+        "t library TSX:BLDP Ballard Power Systems $1.49 (-0.67%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.04 (0.00%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Resu…"
+      ],
+      "removed": [
+        "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.50 (-1.96%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.05 (-0.94%) TSX:BLDP Document Library Press relea…",
+        "t library TSX:BLDP Ballard Power Systems $1.50 (-1.96%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.05 (-0.94%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…"
+      ],
+      "addedCount": 2,
+      "removedCount": 2,
+      "currentRelevant": [],
+      "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+    },
+    "analysis": {
+      "reviewPriority": "high",
+      "matchedKeywords": [
+        "fuel cell",
+        "production",
+        "stack",
+        "bus",
+        "power systems"
+      ],
+      "affectedTarget": "company:ballard",
+      "changeEvidenceStatus": "comparable",
+      "analystSummary": "The page changed and 4 keyword-focused context window(s) changed. Review the surfaced excerpts before forming a claim.",
+      "recommendedChecks": [
+        "Read the added and removed watched-context excerpts, then open the primary source for surrounding context.",
+        "Separate the observed text change from the investment claim it may support.",
+        "If a score changes, attach a dimension-specific scoreEvidence record with rationale, source IDs, evidence date, and provenance."
+      ],
+      "suggestedDatabaseAction": "Review companies.ballard; prepare an explicit evidence-backed patch only if the disclosure changes a supported field."
+    },
+    "researchPacket": {
+      "schemaVersion": "1.0",
+      "evidence": [
+        {
+          "id": "web-fuel-cell-2026-12-16-ballard-investor-news-0d9625a70ace-evidence-1",
+          "sourceId": "ballard-investor-news",
+          "sourceType": "company_official",
+          "url": "https://www.ballard.com/investor-hub/",
+          "pageTitle": "Investor Hub - Ballard",
+          "observedAt": "2026-12-16T02:20:14.601Z",
+          "evidenceLevel": "A",
+          "matchedKeywords": [
+            "fuel cell",
+            "production",
+            "stack",
+            "bus",
+            "power systems"
+          ],
+          "observation": "The page fingerprint changed and the watched-context diff isolated 2 added and 2 removed context window(s).",
+          "changeSet": {
+            "status": "comparable",
+            "method": "watched-context-diff-v1",
+            "added": [
+              "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.49 (-0.67%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.04 (0.00%) TSX:BLDP Document Library Press releas…",
+              "t library TSX:BLDP Ballard Power Systems $1.49 (-0.67%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.04 (0.00%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Resu…"
+            ],
+            "removed": [
+              "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.50 (-1.96%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.05 (-0.94%) TSX:BLDP Document Library Press relea…",
+              "t library TSX:BLDP Ballard Power Systems $1.50 (-1.96%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.05 (-0.94%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…"
+            ],
+            "addedCount": 2,
+            "removedCount": 2,
+            "currentRelevant": [],
+            "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+          },
+          "limitation": "The watched-context diff narrows the changed text around configured keywords, but it is not semantic interpretation. Dynamic page content or nearby boilerplate can still create noise; verify the primary source before supporting a claim."
+        }
+      ],
+      "claim": {
+        "id": "web-fuel-cell-2026-12-16-ballard-investor-news-0d9625a70ace-claim-1",
+        "status": "unverified",
+        "type": "policy_change",
+        "target": "company:ballard",
+        "statement": "Potential policy change affecting company:ballard; exact materiality is not yet verified.",
+        "confidence": "medium",
+        "rationale": "A changed monitored page also contains changed keyword-focused context. This narrows the review target but does not prove the investment implication."
+      },
+      "proposedPatch": {
+        "status": "draft",
+        "executable": false,
+        "operations": [
+          {
+            "op": "review",
+            "path": "companies.ballard.recentUpdates",
+            "value": null,
+            "reason": "Replace this review placeholder with an evidence-specific operation only after the exact disclosure is verified.",
+            "requiresHumanInput": true
+          }
+        ]
+      },
+      "semanticCandidate": {
+        "schemaVersion": "1.0",
+        "status": "candidate",
+        "generator": {
+          "type": "deterministic_heuristic",
+          "version": "1.0"
+        },
+        "createdAt": "2026-12-16T02:20:14.601Z",
+        "target": "company:ballard",
+        "observedFacts": [
+          {
+            "id": "fact-context-change-1",
+            "type": "watched_context_change",
+            "status": "candidate",
+            "beforeExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.50 (-1.96%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.05 (-0.94%) TSX:BLDP Document Library Press relea…",
+            "afterExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.49 (-0.67%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.04 (0.00%) TSX:BLDP Document Library Press releas…",
+            "matchedKeywords": [
+              "fuel cell",
+              "production",
+              "stack",
+              "bus",
+              "power systems"
+            ],
+            "statement": "A keyword-focused source context changed between the previous and current snapshots.",
+            "requiresPrimarySourceVerification": true
+          },
+          {
+            "id": "fact-numeric-change-1",
+            "type": "numeric_change_candidate",
+            "status": "candidate",
+            "beforeExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.50 (-1.96%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.05 (-0.94%) TSX:BLDP Document Library Press relea…",
+            "afterExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.49 (-0.67%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.04 (0.00%) TSX:BLDP Document Library Press releas…",
+            "beforeValue": "1.96%",
+            "afterValue": "0.67%",
+            "unit": "%",
+            "matchedKeywords": [
+              "fuel cell",
+              "production",
+              "stack",
+              "bus",
+              "power systems"
+            ],
+            "statement": "Possible numeric disclosure change in watched context: 1.96% → 0.67%.",
+            "requiresPrimarySourceVerification": true
+          }
+        ],
+        "interpretation": {
+          "status": "candidate",
+          "type": "policy_change",
+          "statement": "Potential policy change disclosure change for company:ballard; a numeric value changed in keyword-focused context and requires primary-source verification.",
+          "confidence": "medium",
+          "rationale": "The same keyword-focused context contains a changed comparable numeric token. This is a review lead, not proof that the number has the same business meaning in both excerpts.",
+          "requiresPrimarySourceVerification": true
+        },
+        "scoreImpact": {
+          "status": "review_required",
+          "candidateDimensions": [
+            "supplyChainImportance",
+            "marketUnderappreciation"
+          ],
+          "direction": null,
+          "proposedScores": {},
+          "reason": "These rubric dimensions may be relevant to the event type, but no direction or score change is proposed before the disclosure is verified."
+        }
+      }
+    },
+    "firstDetectedAt": "2026-12-16T02:20:14.601Z"
+  },
+  {
+    "id": "web-fuel-cell-2026-12-16-jm-news-be1dfb72f053",
+    "sourceType": "ai_scan",
+    "status": "pending",
+    "industryId": "fuel-cell",
+    "companyId": "jm",
+    "nodeId": "catalyst",
+    "impactType": "technology_change",
+    "summary": "Johnson Matthey news changed. The scanner isolated 0 added and 2 removed keyword-focused context window(s) on \"News | Johnson Matthey\". Review the excerpts before changing the supply-chain thesis.",
+    "sourceUrl": "https://matthey.com/news",
+    "sourceNote": "Candidate event generated after the web scanner detected a page-content fingerprint change. Watched-context excerpts narrow the review target but do not prove semantic materiality.",
+    "sourceIds": [
+      "jm-news"
+    ],
+    "submittedBy": "ai",
+    "reviewDecision": null,
+    "reviewedAt": null,
+    "detectedAt": "2026-12-16T02:20:10.938Z",
+    "lastSeenAt": "2026-12-16T02:20:10.938Z",
+    "changeSignature": "be1dfb72f053",
+    "confidence": "medium",
+    "evidenceLevel": "A",
+    "changeEvidence": {
+      "status": "comparable",
+      "method": "watched-context-diff-v1",
+      "added": [],
+      "removed": [
+        "Financial Officer and Chief Operating Officer --> --> --> 09 Oct 2025 Reclassification of Catalyst Technologies and pre close trading update --> --> --> 09 Oct 2025 Reclassification of Catalyst Technologies and pre clos…",
+        "yst Technologies and pre close trading update --> --> --> 09 Oct 2025 Reclassification of Catalyst Technologies and pre close trading update --> --> 20 Entries &nbsp;Per Page 4 &nbsp;Entries per Page 8 &nbsp;Entries per…"
+      ],
+      "addedCount": 0,
+      "removedCount": 2,
+      "currentRelevant": [],
+      "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+    },
+    "analysis": {
+      "reviewPriority": "high",
+      "matchedKeywords": [
+        "fuel cell",
+        "hydrogen",
+        "catalyst"
+      ],
+      "affectedTarget": "company:jm",
+      "changeEvidenceStatus": "comparable",
+      "analystSummary": "The page changed and 2 keyword-focused context window(s) changed. Review the surfaced excerpts before forming a claim.",
+      "recommendedChecks": [
+        "Read the added and removed watched-context excerpts, then open the primary source for surrounding context.",
+        "Separate the observed text change from the investment claim it may support.",
+        "If a score changes, attach a dimension-specific scoreEvidence record with rationale, source IDs, evidence date, and provenance."
+      ],
+      "suggestedDatabaseAction": "Review companies.jm; prepare an explicit evidence-backed patch only if the disclosure changes a supported field."
+    },
+    "researchPacket": {
+      "schemaVersion": "1.0",
+      "evidence": [
+        {
+          "id": "web-fuel-cell-2026-12-16-jm-news-be1dfb72f053-evidence-1",
+          "sourceId": "jm-news",
+          "sourceType": "company_official",
+          "url": "https://matthey.com/news",
+          "pageTitle": "News | Johnson Matthey",
+          "observedAt": "2026-12-16T02:20:10.938Z",
+          "evidenceLevel": "A",
+          "matchedKeywords": [
+            "fuel cell",
+            "hydrogen",
+            "catalyst"
+          ],
+          "observation": "The page fingerprint changed and the watched-context diff isolated 0 added and 2 removed context window(s).",
+          "changeSet": {
+            "status": "comparable",
+            "method": "watched-context-diff-v1",
+            "added": [],
+            "removed": [
+              "Financial Officer and Chief Operating Officer --> --> --> 09 Oct 2025 Reclassification of Catalyst Technologies and pre close trading update --> --> --> 09 Oct 2025 Reclassification of Catalyst Technologies and pre clos…",
+              "yst Technologies and pre close trading update --> --> --> 09 Oct 2025 Reclassification of Catalyst Technologies and pre close trading update --> --> 20 Entries &nbsp;Per Page 4 &nbsp;Entries per Page 8 &nbsp;Entries per…"
+            ],
+            "addedCount": 0,
+            "removedCount": 2,
+            "currentRelevant": [],
+            "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+          },
+          "limitation": "The watched-context diff narrows the changed text around configured keywords, but it is not semantic interpretation. Dynamic page content or nearby boilerplate can still create noise; verify the primary source before supporting a claim."
+        }
+      ],
+      "claim": {
+        "id": "web-fuel-cell-2026-12-16-jm-news-be1dfb72f053-claim-1",
+        "status": "unverified",
+        "type": "technology_change",
+        "target": "company:jm",
+        "statement": "Potential technology change affecting company:jm; exact materiality is not yet verified.",
+        "confidence": "medium",
+        "rationale": "A changed monitored page also contains changed keyword-focused context. This narrows the review target but does not prove the investment implication."
+      },
+      "proposedPatch": {
+        "status": "draft",
+        "executable": false,
+        "operations": [
+          {
+            "op": "review",
+            "path": "companies.jm.recentUpdates",
+            "value": null,
+            "reason": "Replace this review placeholder with an evidence-specific operation only after the exact disclosure is verified.",
+            "requiresHumanInput": true
+          }
+        ]
+      },
+      "semanticCandidate": {
+        "schemaVersion": "1.0",
+        "status": "candidate",
+        "generator": {
+          "type": "deterministic_heuristic",
+          "version": "1.0"
+        },
+        "createdAt": "2026-12-16T02:20:10.938Z",
+        "target": "company:jm",
+        "observedFacts": [],
+        "interpretation": {
+          "status": "candidate",
+          "type": "technology_change",
+          "statement": "Potential technology change disclosure change for company:jm; watched context changed and requires primary-source verification.",
+          "confidence": "low",
+          "rationale": "Keyword-focused context changed, but no reliable comparable numeric before/after candidate was isolated.",
+          "requiresPrimarySourceVerification": true
+        },
+        "scoreImpact": {
+          "status": "review_required",
+          "candidateDimensions": [
+            "validationBarrier",
+            "switchingCost"
+          ],
+          "direction": null,
+          "proposedScores": {},
+          "reason": "These rubric dimensions may be relevant to the event type, but no direction or score change is proposed before the disclosure is verified."
+        }
+      }
+    },
+    "firstDetectedAt": "2026-12-16T02:20:10.938Z"
+  },
+  {
     "id": "web-fuel-cell-2026-12-15-ballard-investor-news-5b1ec30b7dc9",
     "sourceType": "ai_scan",
     "status": "pending",

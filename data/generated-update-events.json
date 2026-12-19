@@ -1,5 +1,190 @@
 [
   {
+    "id": "web-fuel-cell-2026-12-19-ballard-investor-news-8a1e8ac9925b",
+    "sourceType": "ai_scan",
+    "status": "pending",
+    "industryId": "fuel-cell",
+    "companyId": "ballard",
+    "nodeId": "stack",
+    "impactType": "policy_change",
+    "summary": "Ballard official investor newsroom changed. The scanner isolated 2 added and 2 removed keyword-focused context window(s) on \"Investor Hub - Ballard\". Review the excerpts before changing the supply-chain thesis.",
+    "sourceUrl": "https://www.ballard.com/investor-hub/",
+    "sourceNote": "Candidate event generated after the web scanner detected a page-content fingerprint change. Watched-context excerpts narrow the review target but do not prove semantic materiality.",
+    "sourceIds": [
+      "ballard-investor-news"
+    ],
+    "submittedBy": "ai",
+    "reviewDecision": null,
+    "reviewedAt": null,
+    "detectedAt": "2026-12-19T12:09:12.296Z",
+    "lastSeenAt": "2026-12-19T12:09:12.296Z",
+    "changeSignature": "8a1e8ac9925b",
+    "confidence": "medium",
+    "evidenceLevel": "A",
+    "changeEvidence": {
+      "status": "comparable",
+      "method": "watched-context-diff-v1",
+      "added": [
+        "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press relea…",
+        "t library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…"
+      ],
+      "removed": [
+        "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press relea…",
+        "t library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…"
+      ],
+      "addedCount": 2,
+      "removedCount": 2,
+      "currentRelevant": [],
+      "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+    },
+    "analysis": {
+      "reviewPriority": "high",
+      "matchedKeywords": [
+        "fuel cell",
+        "production",
+        "stack",
+        "bus",
+        "power systems"
+      ],
+      "affectedTarget": "company:ballard",
+      "changeEvidenceStatus": "comparable",
+      "analystSummary": "The page changed and 4 keyword-focused context window(s) changed. Review the surfaced excerpts before forming a claim.",
+      "recommendedChecks": [
+        "Read the added and removed watched-context excerpts, then open the primary source for surrounding context.",
+        "Separate the observed text change from the investment claim it may support.",
+        "If a score changes, attach a dimension-specific scoreEvidence record with rationale, source IDs, evidence date, and provenance."
+      ],
+      "suggestedDatabaseAction": "Review companies.ballard; prepare an explicit evidence-backed patch only if the disclosure changes a supported field."
+    },
+    "researchPacket": {
+      "schemaVersion": "1.0",
+      "evidence": [
+        {
+          "id": "web-fuel-cell-2026-12-19-ballard-investor-news-8a1e8ac9925b-evidence-1",
+          "sourceId": "ballard-investor-news",
+          "sourceType": "company_official",
+          "url": "https://www.ballard.com/investor-hub/",
+          "pageTitle": "Investor Hub - Ballard",
+          "observedAt": "2026-12-19T12:09:12.296Z",
+          "evidenceLevel": "A",
+          "matchedKeywords": [
+            "fuel cell",
+            "production",
+            "stack",
+            "bus",
+            "power systems"
+          ],
+          "observation": "The page fingerprint changed and the watched-context diff isolated 2 added and 2 removed context window(s).",
+          "changeSet": {
+            "status": "comparable",
+            "method": "watched-context-diff-v1",
+            "added": [
+              "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press relea…",
+              "t library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…"
+            ],
+            "removed": [
+              "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press relea…",
+              "t library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…"
+            ],
+            "addedCount": 2,
+            "removedCount": 2,
+            "currentRelevant": [],
+            "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+          },
+          "limitation": "The watched-context diff narrows the changed text around configured keywords, but it is not semantic interpretation. Dynamic page content or nearby boilerplate can still create noise; verify the primary source before supporting a claim."
+        }
+      ],
+      "claim": {
+        "id": "web-fuel-cell-2026-12-19-ballard-investor-news-8a1e8ac9925b-claim-1",
+        "status": "unverified",
+        "type": "policy_change",
+        "target": "company:ballard",
+        "statement": "Potential policy change affecting company:ballard; exact materiality is not yet verified.",
+        "confidence": "medium",
+        "rationale": "A changed monitored page also contains changed keyword-focused context. This narrows the review target but does not prove the investment implication."
+      },
+      "proposedPatch": {
+        "status": "draft",
+        "executable": false,
+        "operations": [
+          {
+            "op": "review",
+            "path": "companies.ballard.recentUpdates",
+            "value": null,
+            "reason": "Replace this review placeholder with an evidence-specific operation only after the exact disclosure is verified.",
+            "requiresHumanInput": true
+          }
+        ]
+      },
+      "semanticCandidate": {
+        "schemaVersion": "1.0",
+        "status": "candidate",
+        "generator": {
+          "type": "deterministic_heuristic",
+          "version": "1.0"
+        },
+        "createdAt": "2026-12-19T12:09:12.296Z",
+        "target": "company:ballard",
+        "observedFacts": [
+          {
+            "id": "fact-context-change-1",
+            "type": "watched_context_change",
+            "status": "candidate",
+            "beforeExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press relea…",
+            "afterExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press relea…",
+            "matchedKeywords": [
+              "fuel cell",
+              "production",
+              "stack",
+              "bus",
+              "power systems"
+            ],
+            "statement": "A keyword-focused source context changed between the previous and current snapshots.",
+            "requiresPrimarySourceVerification": true
+          },
+          {
+            "id": "fact-numeric-change-1",
+            "type": "numeric_change_candidate",
+            "status": "candidate",
+            "beforeExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press relea…",
+            "afterExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press relea…",
+            "beforeValue": "1.27%",
+            "afterValue": "1.89%",
+            "unit": "%",
+            "matchedKeywords": [
+              "fuel cell",
+              "production",
+              "stack",
+              "bus",
+              "power systems"
+            ],
+            "statement": "Possible numeric disclosure change in watched context: 1.27% → 1.89%.",
+            "requiresPrimarySourceVerification": true
+          }
+        ],
+        "interpretation": {
+          "status": "candidate",
+          "type": "policy_change",
+          "statement": "Potential policy change disclosure change for company:ballard; a numeric value changed in keyword-focused context and requires primary-source verification.",
+          "confidence": "medium",
+          "rationale": "The same keyword-focused context contains a changed comparable numeric token. This is a review lead, not proof that the number has the same business meaning in both excerpts.",
+          "requiresPrimarySourceVerification": true
+        },
+        "scoreImpact": {
+          "status": "review_required",
+          "candidateDimensions": [
+            "supplyChainImportance",
+            "marketUnderappreciation"
+          ],
+          "direction": null,
+          "proposedScores": {},
+          "reason": "These rubric dimensions may be relevant to the event type, but no direction or score change is proposed before the disclosure is verified."
+        }
+      }
+    },
+    "firstDetectedAt": "2026-12-19T12:09:12.296Z"
+  },
+  {
     "id": "web-fuel-cell-2026-12-18-doe-fuel-cells-95c680f1328f",
     "sourceType": "ai_scan",
     "status": "pending",

@@ -9,7 +9,7 @@
     "baselineAt": "2026-09-08T22:06:30.139Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:46:37.840Z",
+      "capturedAt": "2026-12-19T12:09:10.120Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -153,7 +153,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:37.840Z",
+    "lastCheckedAt": "2026-12-19T12:09:10.120Z",
     "lastChangedAt": "2026-12-16T02:20:10.938Z",
     "lastError": null
   },
@@ -184,7 +184,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:38.427Z",
+    "lastCheckedAt": "2026-12-19T12:09:10.672Z",
     "lastChangedAt": "2026-12-11T23:31:19.369Z",
     "lastError": "HTTP 403"
   },
@@ -198,7 +198,7 @@
     "baselineAt": "2026-09-08T22:06:32.629Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:46:38.597Z",
+      "capturedAt": "2026-12-19T12:09:10.782Z",
       "keywords": [
         "fuel cell",
         "compressor",
@@ -348,7 +348,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:38.597Z",
+    "lastCheckedAt": "2026-12-19T12:09:10.782Z",
     "lastChangedAt": "2026-12-11T23:31:20.865Z",
     "lastError": null
   },
@@ -358,11 +358,11 @@
     "cadence": "weekly",
     "url": "https://www.energy.gov/eere/fuelcells/hydrogen-and-fuel-cell-technologies-office",
     "title": "Alternative Fuels and Feedstocks Office | Department of Energy",
-    "hash": "d29e17e553330c756366a336ec1a1529ebe66a6ad72916cfe40e522b24480d41",
+    "hash": "00c9bb29b01918266ba3407f892a57eb730d1cf0a7019959912bbb5d5b46a486",
     "baselineAt": "2026-09-09T07:03:51.954Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:46:41.809Z",
+      "capturedAt": "2026-12-19T12:09:12.753Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -583,8 +583,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:41.809Z",
-    "lastChangedAt": "2026-12-18T12:46:41.809Z",
+    "lastCheckedAt": "2026-12-19T12:09:12.753Z",
+    "lastChangedAt": "2026-12-19T12:09:12.753Z",
     "lastError": null
   },
   "umicore-ir": {
@@ -593,11 +593,11 @@
     "cadence": "weekly",
     "url": "https://www.umicore.com/en/investors/",
     "title": "Investor relations | Umicore",
-    "hash": "e852009cde59aed54d07df023b39ffcd0984852331935bf8f9afba1825348bad",
+    "hash": "418c55c5a579fa0a49447520e48dfed27a50c731913a8c69a30fc3f3191f7acb",
     "baselineAt": "2026-09-09T07:03:52.032Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-17T13:06:18.992Z",
+      "capturedAt": "2026-12-19T12:09:12.861Z",
       "keywords": [
         "fuel cell",
         "catalyst",
@@ -642,9 +642,9 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:41.918Z",
-    "lastChangedAt": "2026-12-17T13:06:18.992Z",
-    "lastError": "HTTP 522"
+    "lastCheckedAt": "2026-12-19T12:09:12.861Z",
+    "lastChangedAt": "2026-12-19T12:09:12.861Z",
+    "lastError": null
   },
   "sgl-ir": {
     "id": "sgl-ir",
@@ -656,7 +656,7 @@
     "baselineAt": "2026-09-09T07:03:53.205Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:01.423Z",
+      "capturedAt": "2026-12-19T12:09:14.290Z",
       "keywords": [
         "fuel cell",
         "GDL",
@@ -680,7 +680,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:01.423Z",
+    "lastCheckedAt": "2026-12-19T12:09:14.290Z",
     "lastChangedAt": "2026-11-11T14:23:41.370Z",
     "lastError": null
   },
@@ -694,7 +694,7 @@
     "baselineAt": "2026-09-09T07:08:07.547Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:02.320Z",
+      "capturedAt": "2026-12-19T12:09:15.200Z",
       "keywords": [
         "results",
         "order",
@@ -763,7 +763,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:02.320Z",
+    "lastCheckedAt": "2026-12-19T12:09:15.200Z",
     "lastChangedAt": "2026-12-18T12:47:02.320Z",
     "lastError": null
   },
@@ -998,7 +998,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:31.664Z",
+    "lastCheckedAt": "2026-12-19T12:09:27.823Z",
     "lastChangedAt": "2026-10-30T12:56:41.568Z",
     "lastError": "HTTP 403"
   },
@@ -1012,7 +1012,7 @@
     "baselineAt": "2026-09-08T22:06:34.846Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:31.710Z",
+      "capturedAt": "2026-12-19T12:09:27.879Z",
       "keywords": [
         "co-packaged optics",
         "pluggable laser source",
@@ -1030,7 +1030,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:31.710Z",
+    "lastCheckedAt": "2026-12-19T12:09:27.879Z",
     "lastChangedAt": "2026-11-27T16:40:49.177Z",
     "lastError": null
   },
@@ -1265,7 +1265,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:31.784Z",
+    "lastCheckedAt": "2026-12-19T12:09:27.968Z",
     "lastChangedAt": "2026-12-13T21:37:55.162Z",
     "lastError": "HTTP 403"
   },
@@ -1501,9 +1501,9 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:31.869Z",
+    "lastCheckedAt": "2026-12-19T12:09:28.188Z",
     "lastChangedAt": "2026-12-17T13:06:36.010Z",
-    "lastError": null
+    "lastError": "HTTP 503"
   },
   "lumentum-eml": {
     "id": "lumentum-eml",
@@ -1515,7 +1515,7 @@
     "baselineAt": "2026-09-08T22:06:35.710Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:33.517Z",
+      "capturedAt": "2026-12-19T12:09:43.341Z",
       "keywords": [
         "EML",
         "modulated laser",
@@ -1625,7 +1625,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:33.517Z",
+    "lastCheckedAt": "2026-12-19T12:09:43.341Z",
     "lastChangedAt": "2026-06-08T08:07:24.628Z",
     "lastError": null
   },
@@ -1639,7 +1639,7 @@
     "baselineAt": "2026-09-08T22:06:35.829Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:33.657Z",
+      "capturedAt": "2026-12-19T12:09:44.168Z",
       "keywords": [
         "optical components",
         "packaging",
@@ -1720,7 +1720,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:33.657Z",
+    "lastCheckedAt": "2026-12-19T12:09:44.168Z",
     "lastChangedAt": "2026-11-11T14:23:53.747Z",
     "lastError": null
   },
@@ -1734,7 +1734,7 @@
     "baselineAt": "2026-09-09T07:03:57.992Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:36.614Z",
+      "capturedAt": "2026-12-19T12:09:46.933Z",
       "keywords": [
         "Bailly",
         "51.2",
@@ -1955,7 +1955,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:36.614Z",
+    "lastCheckedAt": "2026-12-19T12:09:46.933Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -2190,7 +2190,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:36.920Z",
+    "lastCheckedAt": "2026-12-19T12:09:51.092Z",
     "lastChangedAt": "2026-12-13T21:38:00.676Z",
     "lastError": "HTTP 403"
   },
@@ -2204,7 +2204,7 @@
     "baselineAt": "2026-09-09T07:03:58.260Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:36.961Z",
+      "capturedAt": "2026-12-19T12:09:51.172Z",
       "keywords": [
         "800G",
         "optical transceiver",
@@ -2424,7 +2424,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:36.961Z",
+    "lastCheckedAt": "2026-12-19T12:09:51.172Z",
     "lastChangedAt": "2026-09-16T11:35:40.428Z",
     "lastError": null
   },
@@ -2438,7 +2438,7 @@
     "baselineAt": "2026-09-09T06:04:16.623Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:02.683Z",
+      "capturedAt": "2026-12-19T12:09:15.444Z",
       "keywords": [
         "fuel cell",
         "catalyst coated membrane",
@@ -2610,7 +2610,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:02.683Z",
+    "lastCheckedAt": "2026-12-19T12:09:15.444Z",
     "lastChangedAt": "2026-12-04T14:51:33.602Z",
     "lastError": null
   },
@@ -2624,7 +2624,7 @@
     "baselineAt": "2026-09-09T06:04:17.480Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-17T13:06:24.449Z",
+      "capturedAt": "2026-12-19T12:09:16.491Z",
       "keywords": [
         "fuel cell catalyst",
         "PEM",
@@ -2790,9 +2790,9 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:03.743Z",
+    "lastCheckedAt": "2026-12-19T12:09:16.491Z",
     "lastChangedAt": "2026-12-16T17:14:56.435Z",
-    "lastError": "HTTP 522"
+    "lastError": null
   },
   "sgl-gdl": {
     "id": "sgl-gdl",
@@ -2804,7 +2804,7 @@
     "baselineAt": "2026-09-09T06:26:04.221Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:22.428Z",
+      "capturedAt": "2026-12-19T12:09:17.345Z",
       "keywords": [
         "SIGRACET",
         "gas diffusion layer",
@@ -3024,7 +3024,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:22.428Z",
+    "lastCheckedAt": "2026-12-19T12:09:17.345Z",
     "lastChangedAt": "2026-11-11T14:23:44.188Z",
     "lastError": null
   },
@@ -3218,7 +3218,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:26.667Z",
+    "lastCheckedAt": "2026-12-19T12:09:22.538Z",
     "lastChangedAt": "2026-12-11T23:31:31.541Z",
     "lastError": "HTTP 403"
   },
@@ -3232,7 +3232,7 @@
     "baselineAt": "2026-09-09T06:04:20.529Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:26.794Z",
+      "capturedAt": "2026-12-19T12:09:22.568Z",
       "keywords": [
         "hydrogen storage",
         "Type 4",
@@ -3250,7 +3250,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:26.794Z",
+    "lastCheckedAt": "2026-12-19T12:09:22.568Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -3264,7 +3264,7 @@
     "baselineAt": "2026-09-09T06:04:22.984Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:28.924Z",
+      "capturedAt": "2026-12-19T12:09:24.814Z",
       "keywords": [
         "fuel cell compressor",
         "electric compressor",
@@ -3485,7 +3485,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:28.924Z",
+    "lastCheckedAt": "2026-12-19T12:09:24.814Z",
     "lastChangedAt": "2026-11-24T17:45:57.233Z",
     "lastError": null
   },
@@ -3495,11 +3495,11 @@
     "cadence": "weekly",
     "url": "https://www.energy.gov/eere/fuelcells/parts-fuel-cell",
     "title": "Parts of a Fuel Cell | Department of Energy",
-    "hash": "029b72046fe01d157ed2181a65ad07cf81ce3709ec5bf0967c4cefd01c43dc7d",
+    "hash": "0d4dd2eaf19e5ad16cf2ffe3cbeeb1866e2fd0a350211d909a21d474a86a19df",
     "baselineAt": "2026-09-09T06:04:26.236Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:31.322Z",
+      "capturedAt": "2026-12-19T12:09:27.188Z",
       "keywords": [
         "membrane electrode assembly",
         "MEA",
@@ -3720,8 +3720,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:31.322Z",
-    "lastChangedAt": "2026-12-18T12:47:31.322Z",
+    "lastCheckedAt": "2026-12-19T12:09:27.188Z",
+    "lastChangedAt": "2026-12-19T12:09:27.188Z",
     "lastError": null
   },
   "doe-hydrogen-storage": {
@@ -3730,11 +3730,11 @@
     "cadence": "weekly",
     "url": "https://www.energy.gov/eere/fuelcells/physical-hydrogen-storage",
     "title": "Physical Hydrogen Storage | Department of Energy",
-    "hash": "f20be4c766487a6db16f10b0da3f99d5fdf0fe2a89107f39da9c2a9e6bdebc06",
+    "hash": "5ac3aa2f1500ee5b4cfdd3aff3f27018295615935a8a9f85b60fa13845405496",
     "baselineAt": "2026-09-09T06:04:26.527Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:31.618Z",
+      "capturedAt": "2026-12-19T12:09:27.624Z",
       "keywords": [
         "350 bar",
         "700 bar",
@@ -3920,8 +3920,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:47:31.618Z",
-    "lastChangedAt": "2026-12-18T12:47:31.618Z",
+    "lastCheckedAt": "2026-12-19T12:09:27.624Z",
+    "lastChangedAt": "2026-12-19T12:09:27.624Z",
     "lastError": null
   },
   "toray-official-news": {
@@ -3934,7 +3934,7 @@
     "baselineAt": "2026-11-11T14:23:37.062Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:46:38.945Z",
+      "capturedAt": "2026-12-19T12:09:11.060Z",
       "keywords": [
         "carbon fiber",
         "fuel cell",
@@ -3952,7 +3952,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:38.945Z",
+    "lastCheckedAt": "2026-12-19T12:09:11.060Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -3966,7 +3966,7 @@
     "baselineAt": "2026-11-11T14:23:37.649Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:46:39.527Z",
+      "capturedAt": "2026-12-19T12:09:11.159Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -4188,7 +4188,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:39.527Z",
+    "lastCheckedAt": "2026-12-19T12:09:11.159Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -4198,11 +4198,11 @@
     "cadence": "daily",
     "url": "https://www.ballard.com/investor-hub/",
     "title": "Investor Hub - Ballard",
-    "hash": "059e00b2372c8417d6091c02450d6818fb5c3adaa461ba36ec3451b09a54c5c6",
+    "hash": "a271cd6f393ef4066ac44c31da4a906d12ee8f7f34cb75e0d6f4e3cea9337ad3",
     "baselineAt": "2026-11-11T14:23:38.982Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:46:41.197Z",
+      "capturedAt": "2026-12-19T12:09:12.296Z",
       "keywords": [
         "fuel cell",
         "production",
@@ -4353,15 +4353,15 @@
           ]
         },
         {
-          "hash": "ea32ca54b861cfd6f4755fb8b261acf49664da64aeca2074eb4bb2079c2d7c19",
-          "excerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press relea…",
+          "hash": "49bca7fcaaa866c493453062516269d9ccd1a902a8c89b8e4375a3c754fbe44f",
+          "excerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press relea…",
           "matchedKeywords": [
             "power systems"
           ]
         },
         {
-          "hash": "66143613cf68ab8a3dd35f8445bd23509523562fc2ce7ac315c1266a2370c70a",
-          "excerpt": "t library TSX:BLDP Ballard Power Systems $1.59 (+1.27%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.09 (+0.93%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
+          "hash": "fa5ee74917fddb2fa01ae4b1fa43dbed1ddbd42a017f4bb5d9c015c854a58731",
+          "excerpt": "t library TSX:BLDP Ballard Power Systems $1.62 (+1.89%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+5.50%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
           "matchedKeywords": [
             "power systems"
           ]
@@ -4396,8 +4396,8 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-18T12:46:41.197Z",
-    "lastChangedAt": "2026-12-18T12:46:41.197Z",
+    "lastCheckedAt": "2026-12-19T12:09:12.296Z",
+    "lastChangedAt": "2026-12-19T12:09:12.296Z",
     "lastError": null
   },
   "innolight-news": {
@@ -4406,11 +4406,11 @@
     "cadence": "daily",
     "url": "https://www.innolight.com/news",
     "title": "",
-    "hash": "39d2b85ce98f03cc226720081022da9c3a39dd06790ae913b5082821c1b88278",
+    "hash": "cb1cf289777dca7a231cfa77847d2cbe6105e741253c3124a79ba0af83f75195",
     "baselineAt": "2026-11-11T14:23:56.032Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-18T12:47:35.468Z",
+      "capturedAt": "2026-12-19T12:09:45.891Z",
       "keywords": [
         "800G",
         "1.6T",
@@ -4421,8 +4421,8 @@
       ],
       "segments": []
     },
-    "lastCheckedAt": "2026-12-18T12:47:35.468Z",
-    "lastChangedAt": "2026-12-18T12:47:35.468Z",
+    "lastCheckedAt": "2026-12-19T12:09:45.891Z",
+    "lastChangedAt": "2026-12-19T12:09:45.891Z",
     "lastError": null
   }
 }

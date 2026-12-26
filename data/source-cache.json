@@ -9,7 +9,7 @@
     "baselineAt": "2026-09-08T22:06:30.139Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:47:59.299Z",
+      "capturedAt": "2026-12-26T13:04:11.118Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -153,7 +153,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:47:59.299Z",
+    "lastCheckedAt": "2026-12-26T13:04:11.118Z",
     "lastChangedAt": "2026-12-16T02:20:10.938Z",
     "lastError": null
   },
@@ -167,7 +167,7 @@
     "baselineAt": "2026-09-08T22:06:30.788Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:47:59.933Z",
+      "capturedAt": "2026-12-26T13:04:11.669Z",
       "keywords": [
         "hydrogen",
         "storage",
@@ -184,7 +184,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:47:59.933Z",
+    "lastCheckedAt": "2026-12-26T13:04:11.669Z",
     "lastChangedAt": "2026-12-24T13:54:10.693Z",
     "lastError": null
   },
@@ -198,7 +198,7 @@
     "baselineAt": "2026-09-08T22:06:32.629Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:01.712Z",
+      "capturedAt": "2026-12-26T13:04:13.124Z",
       "keywords": [
         "fuel cell",
         "compressor",
@@ -348,7 +348,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:01.712Z",
+    "lastCheckedAt": "2026-12-26T13:04:13.124Z",
     "lastChangedAt": "2026-12-11T23:31:20.865Z",
     "lastError": null
   },
@@ -362,7 +362,7 @@
     "baselineAt": "2026-09-09T07:03:51.954Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:04.674Z",
+      "capturedAt": "2026-12-26T13:04:15.961Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -583,7 +583,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:04.674Z",
+    "lastCheckedAt": "2026-12-26T13:04:15.961Z",
     "lastChangedAt": "2026-12-24T13:54:15.594Z",
     "lastError": null
   },
@@ -597,7 +597,7 @@
     "baselineAt": "2026-09-09T07:03:52.032Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:04.859Z",
+      "capturedAt": "2026-12-26T13:04:16.104Z",
       "keywords": [
         "fuel cell",
         "catalyst",
@@ -642,7 +642,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:04.859Z",
+    "lastCheckedAt": "2026-12-26T13:04:16.104Z",
     "lastChangedAt": "2026-12-24T13:54:15.932Z",
     "lastError": null
   },
@@ -656,7 +656,7 @@
     "baselineAt": "2026-09-09T07:03:53.205Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:07.283Z",
+      "capturedAt": "2026-12-26T13:04:17.412Z",
       "keywords": [
         "fuel cell",
         "GDL",
@@ -680,7 +680,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:07.283Z",
+    "lastCheckedAt": "2026-12-26T13:04:17.412Z",
     "lastChangedAt": "2026-11-11T14:23:41.370Z",
     "lastError": null
   },
@@ -694,7 +694,7 @@
     "baselineAt": "2026-09-09T07:08:07.547Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:07.966Z",
+      "capturedAt": "2026-12-26T13:04:17.505Z",
       "keywords": [
         "results",
         "order",
@@ -763,7 +763,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:07.966Z",
+    "lastCheckedAt": "2026-12-26T13:04:17.505Z",
     "lastChangedAt": "2026-12-24T13:54:18.213Z",
     "lastError": null
   },
@@ -998,7 +998,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:18.563Z",
+    "lastCheckedAt": "2026-12-26T13:04:31.082Z",
     "lastChangedAt": "2026-10-30T12:56:41.568Z",
     "lastError": "HTTP 403"
   },
@@ -1012,7 +1012,7 @@
     "baselineAt": "2026-09-08T22:06:34.846Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:18.725Z",
+      "capturedAt": "2026-12-26T13:04:31.268Z",
       "keywords": [
         "co-packaged optics",
         "pluggable laser source",
@@ -1030,7 +1030,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:18.725Z",
+    "lastCheckedAt": "2026-12-26T13:04:31.268Z",
     "lastChangedAt": "2026-11-27T16:40:49.177Z",
     "lastError": null
   },
@@ -1044,7 +1044,7 @@
     "baselineAt": "2026-09-08T22:06:34.938Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:19.310Z",
+      "capturedAt": "2026-12-26T13:04:31.346Z",
       "keywords": [
         "optical DSP",
         "PAM4",
@@ -1265,7 +1265,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:19.310Z",
+    "lastCheckedAt": "2026-12-26T13:04:31.346Z",
     "lastChangedAt": "2026-12-13T21:37:55.162Z",
     "lastError": null
   },
@@ -1279,7 +1279,7 @@
     "baselineAt": "2026-09-08T22:06:35.436Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:19.741Z",
+      "capturedAt": "2026-12-26T13:04:32.033Z",
       "keywords": [
         "datacenter",
         "800G",
@@ -1501,7 +1501,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:19.741Z",
+    "lastCheckedAt": "2026-12-26T13:04:32.033Z",
     "lastChangedAt": "2026-12-17T13:06:36.010Z",
     "lastError": null
   },
@@ -1515,7 +1515,7 @@
     "baselineAt": "2026-09-08T22:06:35.710Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:20.310Z",
+      "capturedAt": "2026-12-26T13:04:32.515Z",
       "keywords": [
         "EML",
         "modulated laser",
@@ -1625,7 +1625,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:20.310Z",
+    "lastCheckedAt": "2026-12-26T13:04:32.515Z",
     "lastChangedAt": "2026-06-08T08:07:24.628Z",
     "lastError": null
   },
@@ -1639,7 +1639,7 @@
     "baselineAt": "2026-09-08T22:06:35.829Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:20.533Z",
+      "capturedAt": "2026-12-26T13:04:32.652Z",
       "keywords": [
         "optical components",
         "packaging",
@@ -1720,7 +1720,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:20.533Z",
+    "lastCheckedAt": "2026-12-26T13:04:32.652Z",
     "lastChangedAt": "2026-11-11T14:23:53.747Z",
     "lastError": null
   },
@@ -1734,7 +1734,7 @@
     "baselineAt": "2026-09-09T07:03:57.992Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:23.353Z",
+      "capturedAt": "2026-12-26T13:04:36.846Z",
       "keywords": [
         "Bailly",
         "51.2",
@@ -1955,7 +1955,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:23.353Z",
+    "lastCheckedAt": "2026-12-26T13:04:36.846Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -1969,7 +1969,7 @@
     "baselineAt": "2026-09-09T07:03:58.124Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:23.629Z",
+      "capturedAt": "2026-12-26T13:04:36.984Z",
       "keywords": [
         "PAM4",
         "DSP",
@@ -2190,7 +2190,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:23.629Z",
+    "lastCheckedAt": "2026-12-26T13:04:36.984Z",
     "lastChangedAt": "2026-12-13T21:38:00.676Z",
     "lastError": null
   },
@@ -2204,7 +2204,7 @@
     "baselineAt": "2026-09-09T07:03:58.260Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:23.681Z",
+      "capturedAt": "2026-12-26T13:04:37.254Z",
       "keywords": [
         "800G",
         "optical transceiver",
@@ -2424,7 +2424,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:23.681Z",
+    "lastCheckedAt": "2026-12-26T13:04:37.254Z",
     "lastChangedAt": "2026-09-16T11:35:40.428Z",
     "lastError": null
   },
@@ -2438,7 +2438,7 @@
     "baselineAt": "2026-09-09T06:04:16.623Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:08.424Z",
+      "capturedAt": "2026-12-26T13:04:18.821Z",
       "keywords": [
         "fuel cell",
         "catalyst coated membrane",
@@ -2610,7 +2610,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:08.424Z",
+    "lastCheckedAt": "2026-12-26T13:04:18.821Z",
     "lastChangedAt": "2026-12-04T14:51:33.602Z",
     "lastError": null
   },
@@ -2624,7 +2624,7 @@
     "baselineAt": "2026-09-09T06:04:17.480Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:09.335Z",
+      "capturedAt": "2026-12-26T13:04:19.624Z",
       "keywords": [
         "fuel cell catalyst",
         "PEM",
@@ -2790,7 +2790,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:09.335Z",
+    "lastCheckedAt": "2026-12-26T13:04:19.624Z",
     "lastChangedAt": "2026-12-16T17:14:56.435Z",
     "lastError": null
   },
@@ -2804,7 +2804,7 @@
     "baselineAt": "2026-09-09T06:26:04.221Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:10.069Z",
+      "capturedAt": "2026-12-26T13:04:20.340Z",
       "keywords": [
         "SIGRACET",
         "gas diffusion layer",
@@ -3024,7 +3024,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:10.069Z",
+    "lastCheckedAt": "2026-12-26T13:04:20.340Z",
     "lastChangedAt": "2026-11-11T14:23:44.188Z",
     "lastError": null
   },
@@ -3038,7 +3038,7 @@
     "baselineAt": "2026-09-09T06:04:19.454Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:14.128Z",
+      "capturedAt": "2026-12-26T13:04:25.827Z",
       "keywords": [
         "hydrogen storage",
         "Type IV",
@@ -3218,7 +3218,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:14.128Z",
+    "lastCheckedAt": "2026-12-26T13:04:25.827Z",
     "lastChangedAt": "2026-12-24T13:54:24.281Z",
     "lastError": null
   },
@@ -3232,7 +3232,7 @@
     "baselineAt": "2026-09-09T06:04:20.529Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:15.000Z",
+      "capturedAt": "2026-12-26T13:04:26.815Z",
       "keywords": [
         "hydrogen storage",
         "Type 4",
@@ -3250,7 +3250,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:15.000Z",
+    "lastCheckedAt": "2026-12-26T13:04:26.815Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -3264,7 +3264,7 @@
     "baselineAt": "2026-09-09T06:04:22.984Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:17.245Z",
+      "capturedAt": "2026-12-26T13:04:28.690Z",
       "keywords": [
         "fuel cell compressor",
         "electric compressor",
@@ -3485,7 +3485,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:17.245Z",
+    "lastCheckedAt": "2026-12-26T13:04:28.690Z",
     "lastChangedAt": "2026-12-23T13:50:15.160Z",
     "lastError": null
   },
@@ -3499,7 +3499,7 @@
     "baselineAt": "2026-09-09T06:04:26.236Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:18.157Z",
+      "capturedAt": "2026-12-26T13:04:30.719Z",
       "keywords": [
         "membrane electrode assembly",
         "MEA",
@@ -3720,7 +3720,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:18.157Z",
+    "lastCheckedAt": "2026-12-26T13:04:30.719Z",
     "lastChangedAt": "2026-12-24T13:54:29.567Z",
     "lastError": null
   },
@@ -3734,7 +3734,7 @@
     "baselineAt": "2026-09-09T06:04:26.527Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:18.323Z",
+      "capturedAt": "2026-12-26T13:04:30.905Z",
       "keywords": [
         "350 bar",
         "700 bar",
@@ -3920,7 +3920,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:18.323Z",
+    "lastCheckedAt": "2026-12-26T13:04:30.905Z",
     "lastChangedAt": "2026-12-24T13:54:29.622Z",
     "lastError": null
   },
@@ -3934,7 +3934,7 @@
     "baselineAt": "2026-11-11T14:23:37.062Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:02.260Z",
+      "capturedAt": "2026-12-26T13:04:13.485Z",
       "keywords": [
         "carbon fiber",
         "fuel cell",
@@ -3952,7 +3952,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:02.260Z",
+    "lastCheckedAt": "2026-12-26T13:04:13.485Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -3966,7 +3966,7 @@
     "baselineAt": "2026-11-11T14:23:37.649Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:02.568Z",
+      "capturedAt": "2026-12-26T13:04:13.794Z",
       "keywords": [
         "fuel cell",
         "hydrogen",
@@ -4188,7 +4188,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:02.568Z",
+    "lastCheckedAt": "2026-12-26T13:04:13.794Z",
     "lastChangedAt": null,
     "lastError": null
   },
@@ -4202,7 +4202,7 @@
     "baselineAt": "2026-11-11T14:23:38.982Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:03.878Z",
+      "capturedAt": "2026-12-26T13:04:15.090Z",
       "keywords": [
         "fuel cell",
         "production",
@@ -4396,7 +4396,7 @@
         }
       ]
     },
-    "lastCheckedAt": "2026-12-25T13:48:03.878Z",
+    "lastCheckedAt": "2026-12-26T13:04:15.090Z",
     "lastChangedAt": "2026-12-25T13:48:03.878Z",
     "lastError": null
   },
@@ -4406,11 +4406,11 @@
     "cadence": "daily",
     "url": "https://www.innolight.com/news",
     "title": "",
-    "hash": "3896994dcfc35cf3a23b8abcc112bd6db0ab3f1c067d97a7ae515ca35ad3a348",
+    "hash": "83f370315246713bb4ded021e777bc576ad062b043c9ff90c9dcbaee41510cdb",
     "baselineAt": "2026-11-11T14:23:56.032Z",
     "watchSnapshot": {
       "version": "1.0",
-      "capturedAt": "2026-12-25T13:48:22.420Z",
+      "capturedAt": "2026-12-26T13:04:35.754Z",
       "keywords": [
         "800G",
         "1.6T",
@@ -4421,8 +4421,8 @@
       ],
       "segments": []
     },
-    "lastCheckedAt": "2026-12-25T13:48:22.420Z",
-    "lastChangedAt": "2026-12-25T13:48:22.420Z",
+    "lastCheckedAt": "2026-12-26T13:04:35.754Z",
+    "lastChangedAt": "2026-12-26T13:04:35.754Z",
     "lastError": null
   }
 }

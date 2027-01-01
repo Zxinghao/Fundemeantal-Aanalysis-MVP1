@@ -1,5 +1,356 @@
 [
   {
+    "id": "web-ai-optics-2027-01-01-lumentum-eml-80b806f4395f",
+    "sourceType": "ai_scan",
+    "status": "pending",
+    "industryId": "ai-optics",
+    "companyId": "lumentum",
+    "nodeId": "laser",
+    "impactType": "technology_change",
+    "summary": "Lumentum data-center EMLs changed. The scanner isolated 1 added and 1 removed keyword-focused context window(s) on \"EMLs | Lumentum\". Review the excerpts before changing the supply-chain thesis.",
+    "sourceUrl": "https://www.lumentum.com/en/products/data-center/modulated-lasers/emls",
+    "sourceNote": "Candidate event generated after the web scanner detected a page-content fingerprint change. Watched-context excerpts narrow the review target but do not prove semantic materiality.",
+    "sourceIds": [
+      "lumentum-eml"
+    ],
+    "submittedBy": "ai",
+    "reviewDecision": null,
+    "reviewedAt": null,
+    "detectedAt": "2027-01-01T14:58:14.533Z",
+    "lastSeenAt": "2027-01-01T14:58:14.533Z",
+    "changeSignature": "80b806f4395f",
+    "confidence": "medium",
+    "evidenceLevel": "A",
+    "changeEvidence": {
+      "status": "comparable",
+      "method": "watched-context-diff-v1",
+      "added": [
+        "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2027 Lumentum Operations LLC Le…"
+      ],
+      "removed": [
+        "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2026 Lumentum Operations LLC Le…"
+      ],
+      "addedCount": 1,
+      "removedCount": 1,
+      "currentRelevant": [],
+      "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+    },
+    "analysis": {
+      "reviewPriority": "high",
+      "matchedKeywords": [
+        "EML",
+        "modulated laser",
+        "data center",
+        "800G",
+        "1.6T"
+      ],
+      "affectedTarget": "company:lumentum",
+      "changeEvidenceStatus": "comparable",
+      "analystSummary": "The page changed and 2 keyword-focused context window(s) changed. Review the surfaced excerpts before forming a claim.",
+      "recommendedChecks": [
+        "Read the added and removed watched-context excerpts, then open the primary source for surrounding context.",
+        "Separate the observed text change from the investment claim it may support.",
+        "If a score changes, attach a dimension-specific scoreEvidence record with rationale, source IDs, evidence date, and provenance."
+      ],
+      "suggestedDatabaseAction": "Review companies.lumentum; prepare an explicit evidence-backed patch only if the disclosure changes a supported field."
+    },
+    "researchPacket": {
+      "schemaVersion": "1.0",
+      "evidence": [
+        {
+          "id": "web-ai-optics-2027-01-01-lumentum-eml-80b806f4395f-evidence-1",
+          "sourceId": "lumentum-eml",
+          "sourceType": "company_official",
+          "url": "https://www.lumentum.com/en/products/data-center/modulated-lasers/emls",
+          "pageTitle": "EMLs | Lumentum",
+          "observedAt": "2027-01-01T14:58:14.533Z",
+          "evidenceLevel": "A",
+          "matchedKeywords": [
+            "EML",
+            "modulated laser",
+            "data center",
+            "800G",
+            "1.6T"
+          ],
+          "observation": "The page fingerprint changed and the watched-context diff isolated 1 added and 1 removed context window(s).",
+          "changeSet": {
+            "status": "comparable",
+            "method": "watched-context-diff-v1",
+            "added": [
+              "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2027 Lumentum Operations LLC Le…"
+            ],
+            "removed": [
+              "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2026 Lumentum Operations LLC Le…"
+            ],
+            "addedCount": 1,
+            "removedCount": 1,
+            "currentRelevant": [],
+            "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+          },
+          "limitation": "The watched-context diff narrows the changed text around configured keywords, but it is not semantic interpretation. Dynamic page content or nearby boilerplate can still create noise; verify the primary source before supporting a claim."
+        }
+      ],
+      "claim": {
+        "id": "web-ai-optics-2027-01-01-lumentum-eml-80b806f4395f-claim-1",
+        "status": "unverified",
+        "type": "technology_change",
+        "target": "company:lumentum",
+        "statement": "Potential technology change affecting company:lumentum; exact materiality is not yet verified.",
+        "confidence": "medium",
+        "rationale": "A changed monitored page also contains changed keyword-focused context. This narrows the review target but does not prove the investment implication."
+      },
+      "proposedPatch": {
+        "status": "draft",
+        "executable": false,
+        "operations": [
+          {
+            "op": "review",
+            "path": "companies.lumentum.recentUpdates",
+            "value": null,
+            "reason": "Replace this review placeholder with an evidence-specific operation only after the exact disclosure is verified.",
+            "requiresHumanInput": true
+          }
+        ]
+      },
+      "semanticCandidate": {
+        "schemaVersion": "1.0",
+        "status": "candidate",
+        "generator": {
+          "type": "deterministic_heuristic",
+          "version": "1.0"
+        },
+        "createdAt": "2027-01-01T14:58:14.533Z",
+        "target": "company:lumentum",
+        "observedFacts": [
+          {
+            "id": "fact-context-change-1",
+            "type": "watched_context_change",
+            "status": "candidate",
+            "beforeExcerpt": "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2026 Lumentum Operations LLC Le…",
+            "afterExcerpt": "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2027 Lumentum Operations LLC Le…",
+            "matchedKeywords": [
+              "EML",
+              "modulated laser",
+              "data center",
+              "800G",
+              "1.6T"
+            ],
+            "statement": "A keyword-focused source context changed between the previous and current snapshots.",
+            "requiresPrimarySourceVerification": true
+          }
+        ],
+        "interpretation": {
+          "status": "candidate",
+          "type": "technology_change",
+          "statement": "Potential technology change disclosure change for company:lumentum; watched context changed and requires primary-source verification.",
+          "confidence": "low",
+          "rationale": "Keyword-focused context changed, but no reliable comparable numeric before/after candidate was isolated.",
+          "requiresPrimarySourceVerification": true
+        },
+        "scoreImpact": {
+          "status": "review_required",
+          "candidateDimensions": [
+            "validationBarrier",
+            "switchingCost"
+          ],
+          "direction": null,
+          "proposedScores": {},
+          "reason": "These rubric dimensions may be relevant to the event type, but no direction or score change is proposed before the disclosure is verified."
+        }
+      }
+    },
+    "firstDetectedAt": "2027-01-01T14:58:14.533Z"
+  },
+  {
+    "id": "web-fuel-cell-2027-01-01-ballard-investor-news-c4c5b614010b",
+    "sourceType": "ai_scan",
+    "status": "pending",
+    "industryId": "fuel-cell",
+    "companyId": "ballard",
+    "nodeId": "stack",
+    "impactType": "policy_change",
+    "summary": "Ballard official investor newsroom changed. The scanner isolated 3 added and 3 removed keyword-focused context window(s) on \"Investor Hub - Ballard\". Review the excerpts before changing the supply-chain thesis.",
+    "sourceUrl": "https://www.ballard.com/investor-hub/",
+    "sourceNote": "Candidate event generated after the web scanner detected a page-content fingerprint change. Watched-context excerpts narrow the review target but do not prove semantic materiality.",
+    "sourceIds": [
+      "ballard-investor-news"
+    ],
+    "submittedBy": "ai",
+    "reviewDecision": null,
+    "reviewedAt": null,
+    "detectedAt": "2027-01-01T14:57:57.093Z",
+    "lastSeenAt": "2027-01-01T14:57:57.093Z",
+    "changeSignature": "c4c5b614010b",
+    "confidence": "medium",
+    "evidenceLevel": "A",
+    "changeEvidence": {
+      "status": "comparable",
+      "method": "watched-context-diff-v1",
+      "added": [
+        "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.66 (+2.47%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+2.68%) TSX:BLDP Document Library Press relea…",
+        "t library TSX:BLDP Ballard Power Systems $1.66 (+2.47%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+2.68%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
+        "din page Visit Bluesky page Visit YouTube page Visit Facebook page Copyright 2027 Ballard Power Systems"
+      ],
+      "removed": [
+        "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (-1.82%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.12 (-2.61%) TSX:BLDP Document Library Press relea…",
+        "t library TSX:BLDP Ballard Power Systems $1.62 (-1.82%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.12 (-2.61%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
+        "din page Visit Bluesky page Visit YouTube page Visit Facebook page Copyright 2026 Ballard Power Systems"
+      ],
+      "addedCount": 3,
+      "removedCount": 3,
+      "currentRelevant": [],
+      "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+    },
+    "analysis": {
+      "reviewPriority": "high",
+      "matchedKeywords": [
+        "fuel cell",
+        "production",
+        "stack",
+        "bus",
+        "power systems"
+      ],
+      "affectedTarget": "company:ballard",
+      "changeEvidenceStatus": "comparable",
+      "analystSummary": "The page changed and 6 keyword-focused context window(s) changed. Review the surfaced excerpts before forming a claim.",
+      "recommendedChecks": [
+        "Read the added and removed watched-context excerpts, then open the primary source for surrounding context.",
+        "Separate the observed text change from the investment claim it may support.",
+        "If a score changes, attach a dimension-specific scoreEvidence record with rationale, source IDs, evidence date, and provenance."
+      ],
+      "suggestedDatabaseAction": "Review companies.ballard; prepare an explicit evidence-backed patch only if the disclosure changes a supported field."
+    },
+    "researchPacket": {
+      "schemaVersion": "1.0",
+      "evidence": [
+        {
+          "id": "web-fuel-cell-2027-01-01-ballard-investor-news-c4c5b614010b-evidence-1",
+          "sourceId": "ballard-investor-news",
+          "sourceType": "company_official",
+          "url": "https://www.ballard.com/investor-hub/",
+          "pageTitle": "Investor Hub - Ballard",
+          "observedAt": "2027-01-01T14:57:57.093Z",
+          "evidenceLevel": "A",
+          "matchedKeywords": [
+            "fuel cell",
+            "production",
+            "stack",
+            "bus",
+            "power systems"
+          ],
+          "observation": "The page fingerprint changed and the watched-context diff isolated 3 added and 3 removed context window(s).",
+          "changeSet": {
+            "status": "comparable",
+            "method": "watched-context-diff-v1",
+            "added": [
+              "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.66 (+2.47%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+2.68%) TSX:BLDP Document Library Press relea…",
+              "t library TSX:BLDP Ballard Power Systems $1.66 (+2.47%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+2.68%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
+              "din page Visit Bluesky page Visit YouTube page Visit Facebook page Copyright 2027 Ballard Power Systems"
+            ],
+            "removed": [
+              "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (-1.82%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.12 (-2.61%) TSX:BLDP Document Library Press relea…",
+              "t library TSX:BLDP Ballard Power Systems $1.62 (-1.82%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.12 (-2.61%) TSX:BLDP Document Library Press releases Go to document library Document Ballard Reports Q3 2026 Res…",
+              "din page Visit Bluesky page Visit YouTube page Visit Facebook page Copyright 2026 Ballard Power Systems"
+            ],
+            "addedCount": 3,
+            "removedCount": 3,
+            "currentRelevant": [],
+            "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+          },
+          "limitation": "The watched-context diff narrows the changed text around configured keywords, but it is not semantic interpretation. Dynamic page content or nearby boilerplate can still create noise; verify the primary source before supporting a claim."
+        }
+      ],
+      "claim": {
+        "id": "web-fuel-cell-2027-01-01-ballard-investor-news-c4c5b614010b-claim-1",
+        "status": "unverified",
+        "type": "policy_change",
+        "target": "company:ballard",
+        "statement": "Potential policy change affecting company:ballard; exact materiality is not yet verified.",
+        "confidence": "medium",
+        "rationale": "A changed monitored page also contains changed keyword-focused context. This narrows the review target but does not prove the investment implication."
+      },
+      "proposedPatch": {
+        "status": "draft",
+        "executable": false,
+        "operations": [
+          {
+            "op": "review",
+            "path": "companies.ballard.recentUpdates",
+            "value": null,
+            "reason": "Replace this review placeholder with an evidence-specific operation only after the exact disclosure is verified.",
+            "requiresHumanInput": true
+          }
+        ]
+      },
+      "semanticCandidate": {
+        "schemaVersion": "1.0",
+        "status": "candidate",
+        "generator": {
+          "type": "deterministic_heuristic",
+          "version": "1.0"
+        },
+        "createdAt": "2027-01-01T14:57:57.093Z",
+        "target": "company:ballard",
+        "observedFacts": [
+          {
+            "id": "fact-context-change-1",
+            "type": "watched_context_change",
+            "status": "candidate",
+            "beforeExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (-1.82%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.12 (-2.61%) TSX:BLDP Document Library Press relea…",
+            "afterExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.66 (+2.47%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+2.68%) TSX:BLDP Document Library Press relea…",
+            "matchedKeywords": [
+              "fuel cell",
+              "production",
+              "stack",
+              "bus",
+              "power systems"
+            ],
+            "statement": "A keyword-focused source context changed between the previous and current snapshots.",
+            "requiresPrimarySourceVerification": true
+          },
+          {
+            "id": "fact-numeric-change-1",
+            "type": "numeric_change_candidate",
+            "status": "candidate",
+            "beforeExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.62 (-1.82%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.12 (-2.61%) TSX:BLDP Document Library Press relea…",
+            "afterExcerpt": "ument MD&#038;A Second Quarter 2026 July 31, 2026 Go to document library TSX:BLDP Ballard Power Systems $1.66 (+2.47%) NASDAQ: BLDP NASDAQ: BLDP Ballard Power Systems $1.15 (+2.68%) TSX:BLDP Document Library Press relea…",
+            "beforeValue": "1.82%",
+            "afterValue": "2.47%",
+            "unit": "%",
+            "matchedKeywords": [
+              "fuel cell",
+              "production",
+              "stack",
+              "bus",
+              "power systems"
+            ],
+            "statement": "Possible numeric disclosure change in watched context: 1.82% → 2.47%.",
+            "requiresPrimarySourceVerification": true
+          }
+        ],
+        "interpretation": {
+          "status": "candidate",
+          "type": "policy_change",
+          "statement": "Potential policy change disclosure change for company:ballard; a numeric value changed in keyword-focused context and requires primary-source verification.",
+          "confidence": "medium",
+          "rationale": "The same keyword-focused context contains a changed comparable numeric token. This is a review lead, not proof that the number has the same business meaning in both excerpts.",
+          "requiresPrimarySourceVerification": true
+        },
+        "scoreImpact": {
+          "status": "review_required",
+          "candidateDimensions": [
+            "supplyChainImportance",
+            "marketUnderappreciation"
+          ],
+          "direction": null,
+          "proposedScores": {},
+          "reason": "These rubric dimensions may be relevant to the event type, but no direction or score change is proposed before the disclosure is verified."
+        }
+      }
+    },
+    "firstDetectedAt": "2027-01-01T14:57:57.093Z"
+  },
+  {
     "id": "web-fuel-cell-2026-12-31-forvia-hydrogen-storage-387c8fd9bb60",
     "sourceType": "ai_scan",
     "status": "pending",

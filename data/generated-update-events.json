@@ -1,5 +1,167 @@
 [
   {
+    "id": "web-ai-optics-2027-01-02-lumentum-eml-a63c4a196d39",
+    "sourceType": "ai_scan",
+    "status": "pending",
+    "industryId": "ai-optics",
+    "companyId": "lumentum",
+    "nodeId": "laser",
+    "impactType": "technology_change",
+    "summary": "Lumentum data-center EMLs changed. The scanner isolated 1 added and 1 removed keyword-focused context window(s) on \"EMLs | Lumentum\". Review the excerpts before changing the supply-chain thesis.",
+    "sourceUrl": "https://www.lumentum.com/en/products/data-center/modulated-lasers/emls",
+    "sourceNote": "Candidate event generated after the web scanner detected a page-content fingerprint change. Watched-context excerpts narrow the review target but do not prove semantic materiality.",
+    "sourceIds": [
+      "lumentum-eml"
+    ],
+    "submittedBy": "ai",
+    "reviewDecision": null,
+    "reviewedAt": null,
+    "detectedAt": "2027-01-02T13:44:59.448Z",
+    "lastSeenAt": "2027-01-02T13:44:59.448Z",
+    "changeSignature": "a63c4a196d39",
+    "confidence": "medium",
+    "evidenceLevel": "A",
+    "changeEvidence": {
+      "status": "comparable",
+      "method": "watched-context-diff-v1",
+      "added": [
+        "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2026 Lumentum Operations LLC Le…"
+      ],
+      "removed": [
+        "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2027 Lumentum Operations LLC Le…"
+      ],
+      "addedCount": 1,
+      "removedCount": 1,
+      "currentRelevant": [],
+      "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+    },
+    "analysis": {
+      "reviewPriority": "high",
+      "matchedKeywords": [
+        "EML",
+        "modulated laser",
+        "data center",
+        "800G",
+        "1.6T"
+      ],
+      "affectedTarget": "company:lumentum",
+      "changeEvidenceStatus": "comparable",
+      "analystSummary": "The page changed and 2 keyword-focused context window(s) changed. Review the surfaced excerpts before forming a claim.",
+      "recommendedChecks": [
+        "Read the added and removed watched-context excerpts, then open the primary source for surrounding context.",
+        "Separate the observed text change from the investment claim it may support.",
+        "If a score changes, attach a dimension-specific scoreEvidence record with rationale, source IDs, evidence date, and provenance."
+      ],
+      "suggestedDatabaseAction": "Review companies.lumentum; prepare an explicit evidence-backed patch only if the disclosure changes a supported field."
+    },
+    "researchPacket": {
+      "schemaVersion": "1.0",
+      "evidence": [
+        {
+          "id": "web-ai-optics-2027-01-02-lumentum-eml-a63c4a196d39-evidence-1",
+          "sourceId": "lumentum-eml",
+          "sourceType": "company_official",
+          "url": "https://www.lumentum.com/en/products/data-center/modulated-lasers/emls",
+          "pageTitle": "EMLs | Lumentum",
+          "observedAt": "2027-01-02T13:44:59.448Z",
+          "evidenceLevel": "A",
+          "matchedKeywords": [
+            "EML",
+            "modulated laser",
+            "data center",
+            "800G",
+            "1.6T"
+          ],
+          "observation": "The page fingerprint changed and the watched-context diff isolated 1 added and 1 removed context window(s).",
+          "changeSet": {
+            "status": "comparable",
+            "method": "watched-context-diff-v1",
+            "added": [
+              "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2026 Lumentum Operations LLC Le…"
+            ],
+            "removed": [
+              "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2027 Lumentum Operations LLC Le…"
+            ],
+            "addedCount": 1,
+            "removedCount": 1,
+            "currentRelevant": [],
+            "note": "The page fingerprint changed and one or more keyword-focused context windows also changed. These excerpts are review candidates, not semantic conclusions."
+          },
+          "limitation": "The watched-context diff narrows the changed text around configured keywords, but it is not semantic interpretation. Dynamic page content or nearby boilerplate can still create noise; verify the primary source before supporting a claim."
+        }
+      ],
+      "claim": {
+        "id": "web-ai-optics-2027-01-02-lumentum-eml-a63c4a196d39-claim-1",
+        "status": "unverified",
+        "type": "technology_change",
+        "target": "company:lumentum",
+        "statement": "Potential technology change affecting company:lumentum; exact materiality is not yet verified.",
+        "confidence": "medium",
+        "rationale": "A changed monitored page also contains changed keyword-focused context. This narrows the review target but does not prove the investment implication."
+      },
+      "proposedPatch": {
+        "status": "draft",
+        "executable": false,
+        "operations": [
+          {
+            "op": "review",
+            "path": "companies.lumentum.recentUpdates",
+            "value": null,
+            "reason": "Replace this review placeholder with an evidence-specific operation only after the exact disclosure is verified.",
+            "requiresHumanInput": true
+          }
+        ]
+      },
+      "semanticCandidate": {
+        "schemaVersion": "1.0",
+        "status": "candidate",
+        "generator": {
+          "type": "deterministic_heuristic",
+          "version": "1.0"
+        },
+        "createdAt": "2027-01-02T13:44:59.448Z",
+        "target": "company:lumentum",
+        "observedFacts": [
+          {
+            "id": "fact-context-change-1",
+            "type": "watched_context_change",
+            "status": "candidate",
+            "beforeExcerpt": "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2027 Lumentum Operations LLC Le…",
+            "afterExcerpt": "I, Metro, Long Haul, Submarine Industrial Laser Sensing VCSEL Solutions AI Infrastructure Data Center Connectivity Telecom Industrial Sensing About Us Careers Company Investors Newsroom © 2026 Lumentum Operations LLC Le…",
+            "matchedKeywords": [
+              "EML",
+              "modulated laser",
+              "data center",
+              "800G",
+              "1.6T"
+            ],
+            "statement": "A keyword-focused source context changed between the previous and current snapshots.",
+            "requiresPrimarySourceVerification": true
+          }
+        ],
+        "interpretation": {
+          "status": "candidate",
+          "type": "technology_change",
+          "statement": "Potential technology change disclosure change for company:lumentum; watched context changed and requires primary-source verification.",
+          "confidence": "low",
+          "rationale": "Keyword-focused context changed, but no reliable comparable numeric before/after candidate was isolated.",
+          "requiresPrimarySourceVerification": true
+        },
+        "scoreImpact": {
+          "status": "review_required",
+          "candidateDimensions": [
+            "validationBarrier",
+            "switchingCost"
+          ],
+          "direction": null,
+          "proposedScores": {},
+          "reason": "These rubric dimensions may be relevant to the event type, but no direction or score change is proposed before the disclosure is verified."
+        }
+      }
+    },
+    "firstDetectedAt": "2027-01-02T13:44:59.448Z"
+  },
+  {
     "id": "web-ai-optics-2027-01-01-lumentum-eml-80b806f4395f",
     "sourceType": "ai_scan",
     "status": "pending",
